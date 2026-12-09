@@ -361,12 +361,10 @@
         try { localStorage.removeItem(KEY); } catch (e) { /* ignore */ }
         var due = d.dueAt ? new Date(d.dueAt) : new Date(Date.now() + 864e5);
         var dueTxt = due.toLocaleString('pl-PL', { weekday: 'long', day: 'numeric', month: 'long', hour: '2-digit', minute: '2-digit' });
-        var reg = '/konto?rejestracja=1&tel=' + encodeURIComponent(phone) + '&nr=' + encodeURIComponent(d.number || '');
         app.innerHTML = '<div class="q-ok" role="status"><div class="big"><i class="fa-solid fa-check"></i></div><h2>Zgłoszenie przyjęte</h2><p>Wycenę otrzymasz do 24 godzin, najpóźniej ' + esc(dueTxt) + '. Wyślemy ją SMS-em na numer ' + esc(phone) + '.</p>' +
           '<div class="num">Zgłoszenie ' + esc(d.number || '') + '</div>' +
-          '<div class="tl"><div><i class="fa-solid fa-magnifying-glass"></i><span>Sprawdzamy listę i trasę. Jeśli czegoś zabraknie, zadzwonimy.</span></div><div><i class="fa-solid fa-message"></i><span>Wysyłamy wycenę SMS-em i do panelu klienta.</span></div><div><i class="fa-solid fa-calendar-check"></i><span>Akceptujesz wycenę jednym kliknięciem i potwierdzamy termin.</span></div></div>' +
-          '<div class="ctas" style="justify-content:center">' + (d.hasAccount ? '<a class="btn btn-mint" href="/konto">Zobacz w panelu klienta</a>' : '<a class="btn btn-mint" href="' + esc(reg) + '">Załóż konto i śledź status</a>') + '<a class="btn btn-ghost" href="/">Wróć na stronę</a></div>' +
-          (d.hasAccount ? '' : '<p class="small">Konto zakładasz numerem telefonu i hasłem. To zgłoszenie pojawi się w nim automatycznie.</p>') + '</div>';
+          '<div class="tl"><div><i class="fa-solid fa-magnifying-glass"></i><span>Sprawdzamy listę i trasę. Jeśli czegoś zabraknie, zadzwonimy.</span></div><div><i class="fa-solid fa-message"></i><span>Wysyłamy wycenę SMS-em z linkiem: cena, termin i zakres na piśmie.</span></div><div><i class="fa-solid fa-calendar-check"></i><span>Akceptujesz wycenę jednym kliknięciem i potwierdzamy termin.</span></div></div>' +
+          '<div class="ctas" style="justify-content:center"><a class="btn btn-mint" href="/">Wróć na stronę</a><a class="btn btn-ghost" href="tel:+48735396534"><i class="fa-solid fa-phone"></i>735 396 534</a></div></div>';
         scrollTop();
         if (window.gtag) window.gtag('event', 'generate_lead', { service: S.service });
       })
