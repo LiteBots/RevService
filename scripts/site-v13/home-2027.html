@@ -1,0 +1,209 @@
+<!-- RevSerwis 2027 — szablon strony głównej. Wypełnia go build.pl ({{…}}); nie edytuj Public/index.html ręcznie. -->
+<div class="top" id="topbar" hidden></div>
+<header class="hdr"><div class="wrap">
+  <a class="brand" href="/" aria-label="RevSerwis — strona główna"><img src="/assets/brand/revserwis-mark.png" alt="" width="34" height="34"><span>Rev<b>Serwis</b></span></a>
+  <nav class="nav" aria-label="Główne menu"><a href="#uslugi">Usługi</a><a href="/obszar-dzialania.html">Obszar działania</a><a href="/dla-firm.html">Dla firm</a><a href="/realizacje.html">Opinie i realizacje</a><a href="/po-drodze.html">Po drodze</a><a href="/kontakt.html">Kontakt</a></nav>
+  <div class="right"><a class="tel" href="tel:{{TELH}}"><i class="fa-solid fa-phone"></i>{{TEL}}</a><a class="btn btn-mint btn-sm" href="/wycena.html">Wyceń zlecenie <i class="fa-solid fa-arrow-right"></i></a><button class="menu-btn" type="button" aria-expanded="false" aria-controls="mnav" aria-label="Menu"><i class="fa-solid fa-bars"></i></button></div>
+</div></header>
+<nav class="mnav" id="mnav" aria-label="Menu">{{MNAV}}<a class="btn btn-mint" href="/wycena.html">Wyceń zlecenie</a></nav>
+<main id="tresc">
+<section class="hero">
+  {{SKY}}
+  <div class="aur"></div>
+  {{SCENE}}
+  <div class="wrapH">
+    <div>
+      <span class="eb"><b>W trasie</b> Słupsk · Pomorze · cała Polska · za granicą</span>
+      <h1>Ruszamy, gdy Ty<br><em>masz już cenę.</em></h1>
+      <p class="lead">Przeprowadzki, opróżnianie, transport i wywóz. Dokładna wycena do 24 h — bez zgadywania i bez dopłat na miejscu.</p>
+      <div class="pick" id="pick" role="group" aria-label="Wybierz usługę">
+        <button type="button" class="on" aria-pressed="true" data-u="przeprowadzka" data-s="przeprowadzkę" data-c="&#xf4b8;|&#xf466;|&#xf466;"><i class="fa-solid fa-truck-ramp-box"></i>Przeprowadzka</button>
+        <button type="button" aria-pressed="false" data-u="oproznianie" data-s="opróżnianie" data-c="&#xf1f8;|&#xf466;|&#xf4b8;"><i class="fa-solid fa-box-open"></i>Opróżnianie</button>
+        <button type="button" aria-pressed="false" data-u="transport" data-s="transport" data-c="&#xf26c;|&#xf466;|&#xf472;"><i class="fa-solid fa-dolly"></i>Transport</button>
+        <button type="button" aria-pressed="false" data-u="odpady" data-s="odbiór odpadów" data-c="&#xf1b8;|&#xf1f8;|&#xf1f8;"><i class="fa-solid fa-recycle"></i>Odpady</button>
+        <button type="button" aria-pressed="false" data-u="rozbiorki" data-s="rozbiórkę" data-c="&#xf6e3;|&#xf1f8;|&#xf1b8;"><i class="fa-solid fa-hammer"></i>Rozbiórki</button>
+        <button type="button" aria-pressed="false" data-u="przewoz" data-s="przewóz osób" data-c="&#xf0c0;|&#xf5c1;|&#xf007;"><i class="fa-solid fa-van-shuttle"></i>Przewóz osób</button>
+      </div>
+      <div class="ctas"><a class="btn btn-mint" href="/wycena.html?usluga=przeprowadzka" id="cta">Wyceń przeprowadzkę <i class="fa-solid fa-arrow-right"></i></a><a class="btn btn-ghost" href="tel:{{TELH}}"><i class="fa-solid fa-phone mint"></i> {{TEL}}</a><a class="btn btn-ghost" href="{{WA}}" rel="noopener" target="_blank"><i class="fa-brands fa-whatsapp" style="color:#25d366"></i> WhatsApp</a></div>
+    </div>
+    <aside class="side">
+      <div class="rv">
+        <div class="rv-head">
+          <div class="rv-score"><b>5,0</b><div><span class="stars">★★★★★</span><small>{{TOTAL}} opinii klientów</small></div></div>
+          <div class="src"><a href="{{GURL}}" rel="noopener" target="_blank"><i class="fa-brands fa-google"></i>{{GCOUNT}}</a><a href="{{FURL}}" rel="noopener" target="_blank"><em class="fx" style="font-style:normal">F</em>{{FCOUNT}}</a></div>
+        </div>
+        <div class="rv-body" id="rvBody" aria-live="polite">
+          <i class="fa-solid fa-quote-left q"></i>
+          <p id="rvText">{{RV_TEXT}}</p>
+          <div class="rv-who"><span class="av" id="rvAv">{{RV_AV}}</span><div><b id="rvName">{{RV_NAME}}</b><small id="rvMeta">{{RV_META}}</small></div></div>
+        </div>
+        <div class="rv-dots" id="rvDots">{{RV_DOTS}}</div>
+        <script type="application/json" id="rvData">{{RV_JSON}}</script>
+      </div>
+    </aside>
+  </div>
+  <div class="strip"><div class="in">
+    <div class="c"><i class="fa-solid fa-stopwatch"></i><p><b>Wycena do 24 h</b><span>bezpłatnie, bez rejestracji</span></p></div>
+    <div class="c"><i class="fa-solid fa-file-signature"></i><p><b>Cena na piśmie</b><span>bez dopłat na miejscu</span></p></div>
+    <div class="c"><i class="fa-solid fa-file-invoice"></i><p><b>Faktura VAT</b><span>i legalna utylizacja</span></p></div>
+    <div class="c"><i class="fa-solid fa-location-dot"></i><p><b>{{NCITIES}} miast na Pomorzu</b><span>+ cała Polska z partnerami</span></p></div>
+    <div class="c"><i class="fa-solid fa-camera"></i><p><b>Zdjęcia przed i po</b><span>po każdym zleceniu</span></p></div>
+  </div></div>
+</section>
+
+<section class="sec" id="uslugi"><div class="wrap">
+  <div class="sec-head">
+    <div><span class="eyebrow">Usługi</span><h2 class="h2">Sześć usług.<br>Każdą robimy dobrze.</h2></div>
+    <p class="lead">Wybierz usługę, a formularz wyceny dopasuje pytania: piętra, windę, listę rzeczy pokój po pokoju i zdjęcia.</p>
+  </div>
+  <div class="bento">
+    <a class="svc big" href="/przeprowadzki.html">
+      <span class="ic"><i class="fa-solid fa-truck-ramp-box"></i></span><span class="tag">Najczęściej wybierane</span>
+      <span class="go"><i class="fa-solid fa-arrow-right"></i></span>
+      <svg class="truck" viewBox="0 0 320 180" fill="none" aria-hidden="true"><rect x="10" y="30" width="190" height="110" rx="14" stroke="#03f0ba" stroke-width="6"/><path d="M200 66h58l42 40v34H200z" stroke="#03f0ba" stroke-width="6" stroke-linejoin="round"/><path d="M220 80h32l24 24h-56z" fill="#03f0ba" opacity=".18"/><circle cx="62" cy="146" r="20" fill="#111214" stroke="#03f0ba" stroke-width="6"/><circle cx="250" cy="146" r="20" fill="#111214" stroke="#03f0ba" stroke-width="6"/><rect x="34" y="56" width="62" height="12" rx="6" fill="#03f0ba" opacity=".35"/><rect x="34" y="78" width="110" height="12" rx="6" fill="#03f0ba" opacity=".2"/></svg>
+      <h3>Przeprowadzki</h3>
+      <p>Mieszkania, domy i biura. Krajowe i zagraniczne. Pakujemy, demontujemy, zabezpieczamy folią i kocami.</p>
+      <div class="chips"><span class="chip">Pakowanie i kartony</span><span class="chip">Demontaż mebli</span><span class="chip">Pianina i sejfy</span><span class="chip">Zagraniczne</span></div>
+    </a>
+    <a class="svc" href="/oproznianie.html"><span class="ic"><i class="fa-solid fa-box-open"></i></span><span class="go"><i class="fa-solid fa-arrow-right"></i></span><h3>Opróżnianie</h3><p>Mieszkania, domy, strychy, piwnice — także pod sprzedaż.</p><div class="chips"><span class="chip">Po najemcach</span><span class="chip">Garaże</span></div></a>
+    <a class="svc" href="/transport.html"><span class="ic"><i class="fa-solid fa-dolly"></i></span><span class="go"><i class="fa-solid fa-arrow-right"></i></span><h3>Transport z wniesieniem</h3><p>Meble, AGD, zakupy ze sklepów i z OLX.</p><div class="chips"><span class="chip">Na piętro</span><span class="chip">Palety</span></div></a>
+    <a class="svc" href="/odbior-odpadow.html"><span class="ic"><i class="fa-solid fa-recycle"></i></span><span class="go"><i class="fa-solid fa-arrow-right"></i></span><h3>Odbiór odpadów</h3><p>Gabaryty, AGD, RTV, odpady zielone.</p><div class="chips"><span class="chip">Legalna utylizacja</span></div></a>
+    <a class="svc" href="/rozbiorki.html"><span class="ic"><i class="fa-solid fa-hammer"></i></span><span class="go"><i class="fa-solid fa-arrow-right"></i></span><h3>Rozbiórki i skuwanie</h3><p>Pełne przygotowanie mieszkania do remontu.</p><div class="chips"><span class="chip">Płytki</span><span class="chip">Ścianki</span></div></a>
+    <a class="svc wide" href="/przewozy-osob.html"><span class="ic"><i class="fa-solid fa-van-shuttle"></i></span><span class="go"><i class="fa-solid fa-arrow-right"></i></span><h3>Przewóz osób</h3><p>Busy do 8 osób z bagażem — lotniska Gdańsk, Szczecin, Berlin, wesela i wyjazdy firmowe.</p><div class="chips"><span class="chip">Lotniska</span><span class="chip">Wesela i imprezy</span><span class="chip">Wyjazdy firmowe</span></div></a>
+  </div>
+</div></section>
+
+<section class="sec band"><div class="wrap">
+  <div class="sec-head"><div><span class="eyebrow">Jak to działa</span><h2 class="h2">Od zgłoszenia do realizacji<br>w 4 krokach.</h2></div><a class="btn btn-mint" href="/wycena.html">Zacznij wycenę <i class="fa-solid fa-arrow-right"></i></a></div>
+  <div class="steps">
+    <div class="step"><div class="n on"><i class="fa-solid fa-pen-to-square"></i></div><small>KROK 01</small><b>Opisz zlecenie</b><span>Formularz w 4 krokach, lista rzeczy i do 15 zdjęć. Zajmie ok. 3 minuty.</span></div>
+    <div class="step"><div class="n"><i class="fa-solid fa-file-invoice-dollar"></i></div><small>KROK 02</small><b>Wycena do 24 h</b><span>Konkretna cena, ekipa i termin. Dostajesz SMS z linkiem.</span></div>
+    <div class="step"><div class="n"><i class="fa-solid fa-hand-pointer"></i></div><small>KROK 03</small><b>Akceptujesz jednym kliknięciem</b><span>Link w SMS: cena, termin i zakres na piśmie. Dzień przed przypominamy.</span></div>
+    <div class="step"><div class="n"><i class="fa-solid fa-camera"></i></div><small>KROK 04</small><b>Realizacja ze zdjęciami</b><span>Zdjęcia przed i po, faktura VAT, ocena usługi.</span></div>
+  </div>
+</div></section>
+
+<section class="sec" hidden><div class="wrap">
+  <div class="sec-head"><div><span class="eyebrow">Realizacje</span><h2 class="h2">Przed i po.<br>Bez retuszu.</h2></div><a class="btn btn-ghost" href="/realizacje.html#realizacje">Wszystkie realizacje <i class="fa-solid fa-arrow-right"></i></a></div>
+  <div class="cases" data-cases></div>
+</div></section>
+
+<section class="sec"><div class="wrap split">
+  <div>
+    <span class="eyebrow">Po drodze</span>
+    <h2 class="h2" style="margin-top:14px">Taniej, bo&nbsp;i&nbsp;tak<br>jedziemy.</h2>
+    <p class="lead" style="margin:20px 0 30px">Nasze busy często wracają z tras z wolnym miejscem. Jeśli jedziemy w Twoją stronę, przewieziemy meble, paczki czy ładunek dużo taniej niż osobny kurs.</p>
+    <div class="ctas"><a class="btn btn-mint" href="/po-drodze.html">Zobacz wszystkie trasy</a><a class="btn btn-ghost" href="/wycena.html?usluga=transport">Zapytaj o swoją trasę</a></div>
+  </div>
+  <div class="trips" data-trips27><div class="trip-empty">Wczytujemy aktualne trasy…</div></div>
+</div></section>
+
+<section class="sec band" id="cennik" hidden><div class="wrap">
+  <div class="sec-head"><div><span class="eyebrow">Cennik orientacyjny</span><h2 class="h2" data-pr-title>Ile to kosztuje?</h2></div><p class="lead" data-pr-lead></p></div>
+  <div class="prices" data-pr-items></div>
+  <div class="ctas" style="justify-content:center;margin-top:26px"><a class="btn btn-mint" href="/wycena.html">Poproś o dokładną wycenę <i class="fa-solid fa-arrow-right"></i></a></div>
+</div></section>
+
+<section><div class="wrap"><div class="mapbox">
+  <div>
+    <span class="eyebrow">Obszar działania</span>
+    <h2 class="h2" style="margin-top:14px">Pomorze z bazy.<br>Polska z partnerami.</h2>
+    <div class="legend">
+      <div><span class="sw home"></span><p><b>Pomorskie i zachodniopomorskie</b><span>Obsługujemy sami, z bazy w Słupsku. W okolicach często tego samego dnia.</span></p></div>
+      <div><span class="sw partner"></span><p><b>Pozostałe 14 województw</b><span>Z firmami partnerskimi — jeden kontakt i jedna faktura.</span></p></div>
+      <div><span class="sw abroad"></span><p><b>Za granicą</b><span>Niemcy, Skandynawia, Holandia, Belgia, Wielka Brytania.</span></p></div>
+    </div>
+    <a class="btn btn-ghost" href="/obszar-dzialania.html">Pełna mapa i lista miast <i class="fa-solid fa-arrow-right"></i></a>
+  </div>
+  <div>{{MAP}}</div>
+</div></div></section>
+
+<section class="sec"><div class="wrap">
+  <div class="b2b">
+    <div class="main">
+      <span class="eyebrow">Dla firm i instytucji</span>
+      <h2>Stała współpraca na umowę ramową.</h2>
+      <p>Stały cennik, jeden opiekun, zbiorcza faktura miesięczna z odroczonym terminem i raport ze zdjęciami po każdym zleceniu.</p>
+      <a class="btn" href="/dla-firm.html" style="margin-top:32px">Oferta dla firm <i class="fa-solid fa-arrow-right"></i></a>
+    </div>
+    <div>
+      <div class="who">
+        <div><i class="fa-solid fa-building"></i><b>Zarządcy i wspólnoty</b><span>Wywóz gabarytów, opróżnianie lokali po eksmisji.</span></div>
+        <div><i class="fa-solid fa-helmet-safety"></i><b>Deweloperzy i budowy</b><span>Rozbiórki, skuwanie, wywóz gruzu.</span></div>
+        <div><i class="fa-solid fa-couch"></i><b>Sklepy meblowe i AGD</b><span>Dowóz z wniesieniem, rozliczenie za kurs.</span></div>
+        <div><i class="fa-solid fa-hotel"></i><b>Hotele i pensjonaty</b><span>Wymiana wyposażenia i wywóz przed sezonem.</span></div>
+      </div>
+      <div class="perks"><span><i class="fa-solid fa-file-signature"></i> Umowa ramowa</span><span><i class="fa-solid fa-user-tie"></i> Jeden opiekun</span><span><i class="fa-solid fa-receipt"></i> Faktura zbiorcza</span><span><i class="fa-solid fa-camera"></i> Raport ze zdjęciami</span></div>
+    </div>
+  </div>
+</div></section>
+
+<section class="sec"><div class="wrap">
+  <div class="sec-head"><div><span class="eyebrow">Dlaczego my</span><h2 class="h2">RevSerwis a&nbsp;„pan z ogłoszenia”.</h2></div></div>
+  <div class="cmp">
+    <div class="cmp-row head"><span></span><span class="us"><img src="/assets/brand/revserwis-mark.png" alt=""> RevSerwis</span><span>Typowe ogłoszenie</span></div>
+    <div class="cmp-row"><span>Wycena na piśmie przed zleceniem</span><span class="us"><i class="fa-solid fa-check"></i></span><span><i class="fa-solid fa-xmark"></i></span></div>
+    <div class="cmp-row"><span>Cena bez dopłat na miejscu</span><span class="us"><i class="fa-solid fa-check"></i></span><span><i class="fa-solid fa-xmark"></i></span></div>
+    <div class="cmp-row"><span>Faktura VAT</span><span class="us"><i class="fa-solid fa-check"></i></span><span class="mid">czasem</span></div>
+    <div class="cmp-row"><span>Legalna utylizacja z dokumentem</span><span class="us"><i class="fa-solid fa-check"></i></span><span><i class="fa-solid fa-xmark"></i></span></div>
+    <div class="cmp-row"><span>Potwierdzenie SMS dzień przed</span><span class="us"><i class="fa-solid fa-check"></i></span><span><i class="fa-solid fa-xmark"></i></span></div>
+    <div class="cmp-row"><span>Zdjęcia przed i po</span><span class="us"><i class="fa-solid fa-check"></i></span><span><i class="fa-solid fa-xmark"></i></span></div>
+  </div>
+</div></section>
+
+<section class="sec band" id="opinie"><div class="wrap">
+  <div class="sec-head"><div><span class="eyebrow">Opinie klientów</span><h2 class="h2">Pokazujemy je bez wybierania<br>i bez edycji.</h2></div><a class="btn btn-ghost" href="/realizacje.html">Wszystkie opinie ({{TOTAL}}) <i class="fa-solid fa-arrow-right"></i></a></div>
+  <div class="rgrid">
+    <div class="score">
+      <div><div class="big">5,0</div><div class="stars">★★★★★</div><p class="lead" style="font-size:15px;margin-top:8px">Średnia z {{TOTAL}} opinii na Google i Fixly</p></div>
+      <div class="bars">
+        <div>5<span class="bar"><i style="width:100%"></i></span>{{TOTAL}}</div>
+        <div>4<span class="bar"><i style="width:0"></i></span>0</div>
+        <div>3<span class="bar"><i style="width:0"></i></span>0</div>
+      </div>
+      <div class="src"><a href="{{GURL}}" rel="noopener" target="_blank"><i class="fa-brands fa-google"></i><span>Google<small>{{GCOUNT}} opinii</small></span></a><a href="{{FURL}}" rel="noopener" target="_blank"><span class="fx">F</span><span>Fixly<small>{{FCOUNT}} opinii</small></span></a></div>
+    </div>
+    {{REV_CARDS}}
+  </div>
+</div></section>
+
+<section class="sec"><div class="wrap faqw">
+  <div><span class="eyebrow">FAQ</span><h2 class="h2" style="margin-top:14px">Najczęstsze<br>pytania.</h2><p class="lead" style="margin:18px 0 24px">Nie ma tu Twojego? Napisz — odpowiadamy zwykle w 30 minut.</p><a class="btn btn-ghost" href="{{WA}}" rel="noopener" target="_blank"><i class="fa-brands fa-whatsapp"></i> Zapytaj na WhatsApp</a></div>
+  {{FAQ}}
+</div></section>
+
+<section class="final"><div class="wrap"><div class="box">
+  <div><h2>Opisz zlecenie,<br>wycenę dostaniesz do 24&nbsp;h.</h2><p>Bezpłatnie i bez zobowiązań. W pilnych sprawach: {{TEL}}.</p></div>
+  <div class="acts">
+    <a class="btn b1" href="/wycena.html">Wyceń zlecenie <i class="fa-solid fa-arrow-right"></i></a>
+    <a class="btn b2" href="{{WA}}" rel="noopener" target="_blank"><i class="fa-brands fa-whatsapp"></i> Napisz na WhatsApp</a>
+  </div>
+</div></div></section>
+</main>
+
+<footer class="ft"><div class="wrap">
+  <div class="ft-top">
+    <div class="ft-brand">
+      <a class="brand" href="/"><img src="/assets/brand/revserwis-mark.png" alt="" width="34" height="34"><span>Rev<b>Serwis</b></span></a>
+      <p>Przeprowadzki, opróżnianie, transport, odbiór odpadów, rozbiórki i przewóz osób. Baza w Słupsku, cała Polska z partnerami.</p>
+      <div class="ft-soc"><a href="https://www.facebook.com/profile.php?id=61591448955070" aria-label="Facebook" rel="noopener" target="_blank"><i class="fa-brands fa-facebook-f"></i></a><a href="https://www.instagram.com/revserwis_/" aria-label="Instagram" rel="noopener" target="_blank"><i class="fa-brands fa-instagram"></i></a><a href="{{GURL}}" aria-label="Wizytówka Google" rel="noopener" target="_blank"><i class="fa-brands fa-google"></i></a><a href="{{WA}}" aria-label="WhatsApp" rel="noopener" target="_blank"><i class="fa-brands fa-whatsapp"></i></a></div>
+    </div>
+    <div><h4>Usługi</h4><ul>{{FSVC}}</ul></div>
+    <div><h4>RevSerwis</h4><ul><li><a href="/obszar-dzialania.html">Obszar działania</a></li><li><a href="/dla-firm.html">Dla firm</a></li><li><a href="/realizacje.html">Opinie i realizacje</a></li><li><a href="/po-drodze.html">Po drodze</a></li><li><a href="/polityka-prywatnosci.html">Polityka prywatności</a></li></ul></div>
+    <div><h4>Kontakt</h4><ul class="ft-ct">
+      <li><i class="fa-solid fa-phone"></i><a href="tel:{{TELH}}">{{TEL}}</a></li>
+      <li><i class="fa-regular fa-envelope"></i><a href="mailto:{{MAIL}}">{{MAIL}}</a></li>
+      <li><i class="fa-brands fa-whatsapp"></i><a href="{{WA}}" rel="noopener" target="_blank">WhatsApp</a></li>
+      <li><i class="fa-solid fa-location-dot"></i><span>pl. Zwycięstwa 3, 76-200 Słupsk</span></li>
+      <li><i class="fa-regular fa-clock"></i><span>Pon.–sob. 7:00–20:00</span></li>
+    </ul></div>
+  </div>
+  <div class="ft-cities"><b>Działamy w:</b> {{CITIES}}</div>
+  <div class="ft-legal"><span>© {{YEAR}} Rev Serwis Kacper Taczała · NIP 8393269274 · REGON 545866163</span><a href="/polityka-prywatnosci.html">Polityka prywatności</a></div>
+</div>
+<div class="ft-word" aria-hidden="true">RevSerwis</div>
+</footer>
+<div class="mbar"><a href="tel:{{TELH}}"><i class="fa-solid fa-phone"></i>Zadzwoń</a><a class="wa" href="{{WA}}" rel="noopener" target="_blank"><i class="fa-brands fa-whatsapp"></i>WhatsApp</a><a class="q" href="/wycena.html">Wyceń</a></div>
+<script src="/assets/home27.js?v={{VER}}" defer></script>
+</body>
+</html>
