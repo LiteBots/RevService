@@ -1,0 +1,386 @@
+{
+  "_info": "Strony konkretnych rzeczy i prac (np. wywoz-lodowki.html). cities: true = także wersje dla miast z listy cityPages (np. wywoz-lodowki-ustka.html). price: wyrażenie dopasowujące pozycję cennika z RevMi („Strona i cennik”) — pokaże cenę „od”, jeśli jest wpisana i cennik włączony. keywords: inne nazwy tej samej potrzeby (trafiają do treści i pytań). Strony generuje serwer (lib/seo), nie trzeba niczego budować.",
+  "cityPages": ["slupsk", "ustka", "lebork", "bytow", "darlowo", "miastko"],
+  "things": [
+    {
+      "slug": "wywoz-gabarytow", "service": "odpady", "icon": "fa-couch", "cities": true, "wystawka": true,
+      "name": "Wywóz gabarytów", "h1": "Wywóz gabarytów",
+      "title": "Wywóz gabarytów z wniesieniem z mieszkania — meble, AGD, materace",
+      "desc": "Wywóz gabarytów bez czekania na wystawkę: sami wyniesiemy meble, AGD, materace i dywany z mieszkania, piwnicy lub posesji i oddamy do legalnej utylizacji.",
+      "lead": "Nie musisz czekać na wystawkę ani znosić niczego pod blok. Przyjedziemy w ustalonym terminie, wyniesiemy gabaryty z mieszkania, piwnicy albo posesji i oddamy je do legalnej utylizacji.",
+      "keywords": ["wywóz gabarytów", "odbiór gabarytów", "odpady wielkogabarytowe", "wywóz starych mebli i sprzętów", "gabaryty z mieszkania"],
+      "items": ["Szafy, meblościanki, komody i regały", "Wersalki, kanapy, narożniki i fotele", "Materace, łóżka i stelaże", "Lodówki, pralki, kuchenki i zmywarki", "Dywany, wykładziny i panele", "Rowery, wózki, sprzęt ogrodowy"],
+      "how": "Najlepiej wypisz wszystko w formularzu albo wyślij zdjęcia na WhatsApp. Im więcej zabierzemy za jednym razem, tym mniej zapłacisz za jedną rzecz, bo dojazd i ekipa dzielą się na całe zlecenie.",
+      "faq": [
+        ["Czym różni się to od gminnej wystawki?", "Wystawka odbywa się w terminie gminy, a rzeczy trzeba samemu znieść pod budynek. My przyjeżdżamy w Twoim terminie, wynosimy z każdego piętra i zabieramy wszystko naraz, także AGD i gruz w workach."],
+        ["Czy zabierzecie gabaryty z piwnicy lub strychu?", "Tak. Wynosimy z piwnic, strychów, garaży i komórek, także z wąskich klatek schodowych."],
+        ["Czy dostanę potwierdzenie utylizacji?", "Tak, na życzenie. Firmom i zarządcom wystawiamy potwierdzenie przekazania odpadów."]
+      ],
+      "price": "gabaryt", "related": ["wywoz-mebli", "wywoz-lodowki", "wywoz-wersalki", "wywoz-materaca"]
+    },
+    {
+      "slug": "wywoz-lodowki", "service": "odpady", "icon": "fa-snowflake", "cities": true, "wystawka": true,
+      "name": "Wywóz lodówki", "h1": "Wywóz starej lodówki",
+      "title": "Wywóz starej lodówki i zamrażarki z wniesieniem — legalna utylizacja",
+      "desc": "Odbierzemy starą lodówkę, chłodziarkę lub zamrażarkę z każdego piętra i oddamy do legalnej utylizacji. Także przy dostawie nowej lodówki.",
+      "lead": "Stara lodówka to elektroodpad z czynnikiem chłodniczym, więc nie można jej wystawić przy śmietniku. Zniesiemy ją z mieszkania, także bez windy, i oddamy do punktu, który ją legalnie zutylizuje.",
+      "keywords": ["wywóz lodówki", "odbiór starej lodówki", "utylizacja lodówki", "wywóz zamrażarki", "odbiór chłodziarki", "stara lodówka do zabrania"],
+      "items": ["Lodówki wolnostojące i do zabudowy", "Lodówki side by side i dwudrzwiowe", "Zamrażarki skrzyniowe i szufladowe", "Chłodziarki i witryny chłodnicze", "Lodówki z piwnic, garaży i działek"],
+      "how": "Przed odbiorem odłącz lodówkę od prądu dzień wcześniej, żeby się rozmroziła, i wyjmij jedzenie. Lodówkę do zabudowy możemy wymontować z szafki.",
+      "faq": [
+        ["Czy mogę wystawić lodówkę na wystawkę?", "Zależy od gminy, ale na wystawce sam musisz ją znieść i czekać na termin. Lodówki często nie są odbierane z wystawki, bo to elektroodpad. My zabieramy ją z mieszkania i oddajemy do legalnej utylizacji."],
+        ["Czy odbierzecie lodówkę z 4. piętra bez windy?", "Tak, nosimy w dwie osoby, z pasami i zabezpieczeniem klatki."],
+        ["Czy przywieziecie nową lodówkę i zabierzecie starą?", "Tak. Odbierzemy nową ze sklepu, wniesiemy ją i od razu zabierzemy starą."]
+      ],
+      "price": "lodów|AGD|gabaryt", "related": ["odbior-pralki", "odbior-agd", "transport-agd", "wywoz-gabarytow"]
+    },
+    {
+      "slug": "odbior-pralki", "service": "odpady", "icon": "fa-soap", "cities": true, "wystawka": true,
+      "name": "Odbiór pralki", "h1": "Odbiór starej pralki",
+      "title": "Odbiór i wywóz starej pralki lub suszarki — z wyniesieniem z mieszkania",
+      "desc": "Zabierzemy starą pralkę, suszarkę lub pralko-suszarkę z łazienki, piwnicy czy garażu i oddamy do legalnej utylizacji. Odłączymy ją od wody.",
+      "lead": "Pralka waży 60–80 kg i trudno ją znieść samemu. Odłączymy ją od wody i odpływu, wyniesiemy z łazienki lub piwnicy i oddamy do recyklingu.",
+      "keywords": ["odbiór pralki", "wywóz pralki", "utylizacja pralki", "odbiór suszarki", "stara pralka do oddania", "wywóz pralki automatycznej"],
+      "items": ["Pralki ładowane od frontu i od góry", "Suszarki bębnowe i pralko-suszarki", "Pralki do zabudowy (wymontujemy)", "Wirówki i stare pralki Frania"],
+      "how": "Jeśli możesz, zakręć zawór wody przed naszym przyjazdem. Wąż i odpływ odłączymy sami. Pralkę do zabudowy wymontujemy z szafki.",
+      "faq": [
+        ["Czy odłączacie pralkę od wody?", "Tak, odłączamy wąż i odpływ i zabezpieczamy przyłącze. Nie podłączamy jednak nowych instalacji wodnych."],
+        ["Czy zabierzecie pralkę razem z innymi rzeczami?", "Tak, najtaniej wychodzi, gdy dorzucisz inne gabaryty albo AGD przy jednym przyjeździe."],
+        ["Czy wniesiecie nową pralkę?", "Tak, w ramach transportu z wniesieniem przywieziemy nową pralkę ze sklepu i zabierzemy starą."]
+      ],
+      "price": "pralk|AGD|gabaryt", "related": ["wywoz-lodowki", "odbior-agd", "transport-agd", "wywoz-gabarytow"]
+    },
+    {
+      "slug": "odbior-agd", "service": "odpady", "icon": "fa-blender", "cities": false, "wystawka": true,
+      "name": "Odbiór AGD", "h1": "Odbiór starego AGD: zmywarki, kuchenki, piekarniki",
+      "title": "Odbiór starego AGD — zmywarki, kuchenki, piekarniki, mikrofalówki",
+      "desc": "Wywóz starego AGD z wniesieniem: zmywarki, kuchenki gazowe i elektryczne, piekarniki, płyty, okapy i mikrofalówki. Legalna utylizacja elektroodpadów.",
+      "lead": "Wymieniasz kuchnię albo sprzęt się zepsuł? Zabierzemy zmywarkę, kuchenkę, piekarnik, okap i drobne AGD za jednym razem i oddamy wszystko do recyklingu elektroodpadów.",
+      "keywords": ["odbiór AGD", "wywóz zmywarki", "wywóz kuchenki", "utylizacja piekarnika", "zużyty sprzęt AGD", "elektroodpady z domu"],
+      "items": ["Zmywarki wolnostojące i do zabudowy", "Kuchenki gazowe i elektryczne", "Piekarniki, płyty indukcyjne i okapy", "Mikrofalówki, ekspresy i drobne AGD", "Bojlery i piecyki gazowe (po odłączeniu przez instalatora)"],
+      "how": "Kuchenkę gazową musi wcześniej odłączyć uprawniony instalator. Zmywarkę i piekarnik wymontujemy z zabudowy sami.",
+      "faq": [
+        ["Czy odłączacie kuchenkę gazową?", "Nie, kuchenkę gazową musi odłączyć instalator z uprawnieniami. Elektryczną odłączymy z gniazda sami."],
+        ["Czy zabierzecie całą starą kuchnię z AGD?", "Tak. Możemy zdemontować i wywieźć meble kuchenne razem ze sprzętem, to opróżnianie albo demontaż zabudowy."]
+      ],
+      "price": "AGD|gabaryt", "related": ["wywoz-lodowki", "odbior-pralki", "odbior-rtv", "demontaz-wanny"]
+    },
+    {
+      "slug": "odbior-rtv", "service": "odpady", "icon": "fa-tv", "cities": false, "wystawka": false,
+      "name": "Odbiór RTV i elektroniki", "h1": "Odbiór telewizorów, RTV i elektroniki",
+      "title": "Odbiór starego telewizora, RTV i elektroniki — utylizacja elektroodpadów",
+      "desc": "Zabierzemy stare telewizory (także kineskopowe), monitory, komputery, drukarki i sprzęt audio. Oddajemy do legalnego recyklingu elektroodpadów.",
+      "lead": "Stare telewizory kineskopowe są ciężkie, a elektroniki nie wolno wyrzucać do śmieci. Zabierzemy cały sprzęt RTV i komputerowy z domu albo z biura i oddamy go do recyklingu.",
+      "keywords": ["odbiór telewizora", "wywóz starego telewizora", "utylizacja RTV", "odbiór elektroniki", "zużyty sprzęt elektroniczny", "utylizacja monitorów i komputerów"],
+      "items": ["Telewizory LCD, plazmowe i kineskopowe", "Monitory, komputery i laptopy", "Drukarki, kserokopiarki i niszczarki", "Wieże, głośniki i sprzęt audio", "Sprzęt z biur i likwidowanych firm"],
+      "how": "Z komputerów i laptopów wyjmij dyski albo usuń dane przed odbiorem. Dla firm wystawiamy potwierdzenie przekazania elektroodpadów.",
+      "faq": [
+        ["Czy zabierzecie telewizor kineskopowy?", "Tak, także duże i ciężkie telewizory kineskopowe."],
+        ["Czy odbieracie sprzęt z biur?", "Tak, odbieramy elektronikę z biur i firm, z potwierdzeniem utylizacji na fakturze."]
+      ],
+      "price": "RTV|AGD|gabaryt", "related": ["odbior-agd", "wywoz-gabarytow", "przeprowadzka-biura"]
+    },
+    {
+      "slug": "wywoz-mebli", "service": "odpady", "icon": "fa-couch", "cities": true, "wystawka": true,
+      "name": "Wywóz mebli", "h1": "Wywóz starych mebli",
+      "title": "Wywóz starych mebli z mieszkania — szafy, meblościanki, łóżka, stoły",
+      "desc": "Wywóz starych mebli z każdego piętra: meblościanki, szafy, komody, łóżka, stoły i krzesła. Rozkręcimy, wyniesiemy i oddamy do utylizacji.",
+      "lead": "Meblościanka po babci, szafa, której nie da się znieść w całości, stół i krzesła? Rozkręcimy meble na miejscu, wyniesiemy je bez porysowania klatki i oddamy do utylizacji albo przekażemy dalej, jeśli są w dobrym stanie.",
+      "keywords": ["wywóz mebli", "wywóz starych mebli", "utylizacja mebli", "wywóz meblościanki", "wywóz szafy", "odbiór mebli z mieszkania"],
+      "items": ["Meblościanki i segmenty", "Szafy, komody i regały", "Łóżka, stelaże i zagłówki", "Stoły, krzesła i ławy", "Meble kuchenne i łazienkowe", "Meble biurowe"],
+      "how": "Zaznacz w formularzu, które meble trzeba rozkręcić. Zabierzemy narzędzia i rozbierzemy je na miejscu, żeby przeszły przez drzwi i klatkę.",
+      "faq": [
+        ["Czy rozkręcacie meble przed wywozem?", "Tak, rozkręcamy szafy, meblościanki i łóżka na miejscu. Duże zabudowy demontujemy."],
+        ["Czy meble w dobrym stanie trafiają na śmietnik?", "Nie musi tak być. Meble w dobrym stanie możemy przekazać dalej, zamiast je utylizować."],
+        ["Czy zabierzecie meble z domu jednorodzinnego i działki?", "Tak, także z domków letniskowych, altan i garaży."]
+      ],
+      "price": "gabaryt|mebl", "related": ["wywoz-wersalki", "wywoz-materaca", "wywoz-gabarytow", "oproznianie-mieszkania-po-zmarlym"]
+    },
+    {
+      "slug": "wywoz-wersalki", "service": "odpady", "icon": "fa-couch", "cities": true, "wystawka": true,
+      "name": "Wywóz wersalki i kanapy", "h1": "Wywóz wersalki, kanapy i narożnika",
+      "title": "Wywóz starej wersalki, kanapy, narożnika i fotela — z wyniesieniem",
+      "desc": "Zabierzemy starą wersalkę, kanapę, narożnik lub fotele z mieszkania, także z wyższych pięter bez windy. Rozbierzemy narożnik, jeśli nie przejdzie przez drzwi.",
+      "lead": "Kupujesz nową kanapę i nie wiesz, co zrobić ze starą? Wyniesiemy wersalkę, narożnik albo fotele, w razie potrzeby rozbierzemy je na części, i oddamy do utylizacji. Możemy też przywieźć nową kanapę i zabrać starą jednym kursem.",
+      "keywords": ["wywóz wersalki", "wywóz kanapy", "wywóz narożnika", "utylizacja wersalki", "odbiór starej kanapy", "wywóz fotela"],
+      "items": ["Wersalki i tapczany", "Kanapy i sofy", "Narożniki (rozbierzemy na moduły)", "Fotele i pufy", "Leżanki i szezlongi"],
+      "how": "Narożniki zwykle rozkładają się na moduły. Jeśli nie, rozbierzemy je na miejscu. Podaj w formularzu piętro i szerokość klatki, jeśli jest wąska.",
+      "faq": [
+        ["Czy zabierzecie samą wersalkę?", "Tak, odbieramy też pojedyncze meble. Taniej wychodzi, gdy dorzucisz inne gabaryty."],
+        ["Czy przywieziecie nową kanapę i zabierzecie starą?", "Tak, to częste zlecenie: odbieramy nową kanapę ze sklepu lub z OLX, wnosimy ją i zabieramy starą."]
+      ],
+      "price": "gabaryt|mebl", "related": ["wywoz-mebli", "wywoz-materaca", "transport-z-olx", "transport-mebli"]
+    },
+    {
+      "slug": "wywoz-materaca", "service": "odpady", "icon": "fa-bed", "cities": false, "wystawka": true,
+      "name": "Wywóz materaca", "h1": "Wywóz starego materaca i łóżka",
+      "title": "Wywóz starego materaca i łóżka — odbiór z mieszkania, hotelu, pensjonatu",
+      "desc": "Odbierzemy stare materace, łóżka i stelaże z mieszkań, hoteli i pensjonatów. Pojedyncze sztuki i duże ilości przy wymianie wyposażenia.",
+      "lead": "Materace są nieporęczne i nie mieszczą się w samochodzie osobowym. Zabierzemy jeden materac z mieszkania albo kilkadziesiąt z hotelu przy wymianie wyposażenia przed sezonem.",
+      "keywords": ["wywóz materaca", "utylizacja materaca", "odbiór starego materaca", "wywóz łóżka", "wymiana materacy w hotelu"],
+      "items": ["Materace sprężynowe, piankowe i lateksowe", "Łóżka, stelaże i zagłówki", "Materace i łóżka z hoteli, pensjonatów i kwater", "Łóżka piętrowe i dziecięce"],
+      "how": "Przy większych ilościach, np. z hotelu, podaj liczbę sztuk i piętra. Zaplanujemy odpowiednią ekipę i dowieziemy nowe materace, jeśli trzeba.",
+      "faq": [
+        ["Czy odbieracie materace z hoteli i pensjonatów?", "Tak, przy wymianie wyposażenia wynosimy stare materace i łóżka, a nowe wnosimy i rozstawiamy. Pracujemy poza godzinami gości."],
+        ["Czy zabierzecie jeden materac?", "Tak, ale opłaca się dorzucić inne rzeczy do wywozu przy tym samym przyjeździe."]
+      ],
+      "price": "gabaryt", "related": ["wywoz-mebli", "wywoz-wersalki", "wywoz-gabarytow"]
+    },
+    {
+      "slug": "wywoz-gruzu", "service": "rozbiorki", "icon": "fa-trowel-bricks", "cities": true, "wystawka": false,
+      "name": "Wywóz gruzu", "h1": "Wywóz gruzu w workach i big bagach",
+      "title": "Wywóz gruzu w workach i big bagach — z wyniesieniem z mieszkania",
+      "desc": "Wywóz gruzu po remoncie bez kontenera pod blokiem: zniesiemy worki i big bagi z mieszkania, także bez windy, i oddamy gruz do legalnej utylizacji.",
+      "lead": "Po skuciu płytek czy ścianki zostaje gruz, którego nie wolno wyrzucać do śmietnika, a kontener pod blokiem często nie wchodzi w grę. Zniesiemy worki i big bagi z każdego piętra i wywieziemy je do utylizacji.",
+      "keywords": ["wywóz gruzu", "odbiór gruzu w workach", "wywóz gruzu z mieszkania", "utylizacja gruzu", "wywóz odpadów remontowych", "big bag z gruzem"],
+      "items": ["Gruz w workach i big bagach", "Płytki, cegły, beton i tynk", "Odpady remontowe: płyty g-k, panele, wykładziny", "Stara armatura, umywalki i sedesy", "Gruz z rozbiórki pieców kaflowych"],
+      "how": "Gruz najlepiej pakować w mocne worki do 25 kg albo big bagi. Jeśli remont dopiero planujesz, możemy też skuć płytki i wywieźć gruz w jednym zleceniu.",
+      "faq": [
+        ["Czy muszę mieć kontener?", "Nie. Wywozimy gruz w workach i big bagach naszym busem, bez kontenera pod budynkiem."],
+        ["Czy zniesiecie gruz z piętra bez windy?", "Tak, znosimy worki z każdego piętra."],
+        ["Czy gruz trafia do legalnej utylizacji?", "Tak, oddajemy go do punktów przyjmujących odpady budowlane. Firmom wystawiamy potwierdzenie."]
+      ],
+      "price": "gruz|skuc|płyt", "related": ["skuwanie-plytek", "demontaz-wanny", "rozbiorka-pieca"]
+    },
+    {
+      "slug": "skuwanie-plytek", "service": "rozbiorki", "icon": "fa-hammer", "cities": false, "wystawka": false,
+      "name": "Skuwanie płytek", "h1": "Skuwanie płytek w łazience i kuchni",
+      "title": "Skuwanie płytek ze ścian i podłóg — łazienka i kuchnia, z wywozem gruzu",
+      "desc": "Skujemy płytki ze ścian i podłóg w łazience, kuchni i na balkonie, zabezpieczymy mieszkanie i wywieziemy gruz. Standardowa łazienka w jeden dzień.",
+      "lead": "Przygotujemy łazienkę albo kuchnię do remontu: skujemy płytki i klej do równego podłoża, zdemontujemy wannę, umywalkę i sedes i wywieziemy cały gruz. Fachowiec od remontu wchodzi na gotowe.",
+      "keywords": ["skuwanie płytek", "skucie płytek w łazience", "kucie kafelek", "zrywanie płytek z podłogi", "przygotowanie łazienki do remontu"],
+      "items": ["Płytki ścienne i podłogowe", "Klej i stare wylewki", "Płytki na balkonach i tarasach", "Demontaż wanny, brodzika, umywalki i WC", "Zabezpieczenie drzwi, okien i klatki"],
+      "how": "Podaj w formularzu przybliżoną powierzchnię płytek w m² i czy zostają jakieś elementy, np. drzwi albo grzejnik. Wycenimy dokładnie, zanim przyjedziemy.",
+      "faq": [
+        ["Ile trwa skucie płytek w łazience?", "Standardową łazienkę skuwamy i wynosimy gruz zwykle w jeden dzień."],
+        ["Czy zabezpieczacie mieszkanie przed pyłem?", "Tak, zakrywamy drzwi i przejścia folią, a klatkę sprzątamy po wyniesieniu gruzu."]
+      ],
+      "price": "skuc|płyt", "related": ["wywoz-gruzu", "demontaz-wanny", "rozbiorka-pieca"]
+    },
+    {
+      "slug": "demontaz-wanny", "service": "rozbiorki", "icon": "fa-bath", "cities": false, "wystawka": false,
+      "name": "Demontaż i wywóz wanny", "h1": "Demontaż i wywóz starej wanny",
+      "title": "Demontaż i wywóz starej wanny żeliwnej, kabiny i sedesu",
+      "desc": "Zdemontujemy i wyniesiemy starą wannę żeliwną lub akrylową, kabinę prysznicową, umywalkę i sedes. Rozbijemy obudowę i wywieziemy wszystko do utylizacji.",
+      "lead": "Wanna żeliwna waży nawet 100–150 kg i nie przejdzie przez wąską klatkę w całości. Zdemontujemy ją razem z obudową, w razie potrzeby rozbijemy na miejscu i wyniesiemy z każdego piętra.",
+      "keywords": ["demontaż wanny", "wywóz wanny żeliwnej", "utylizacja wanny", "demontaż kabiny prysznicowej", "wywóz sedesu i umywalki"],
+      "items": ["Wanny żeliwne, stalowe i akrylowe", "Obudowy wanien z płytek", "Kabiny i brodziki prysznicowe", "Sedesy, umywalki i bidety", "Szafki i lustra łazienkowe"],
+      "how": "Przed demontażem zakręć wodę w łazience. Odłączymy odpływy i zabezpieczymy rury korkami, żeby fachowiec mógł potem od razu pracować.",
+      "faq": [
+        ["Czy rozbijacie wannę żeliwną?", "Tak, jeśli nie przejdzie w całości przez drzwi lub klatkę, rozbijamy ją na miejscu."],
+        ["Czy podłączacie nową wannę?", "Nie, zajmujemy się demontażem i wywozem. Montaż zostawiamy hydraulikowi."]
+      ],
+      "price": "skuc|płyt|gruz", "related": ["skuwanie-plytek", "wywoz-gruzu", "odbior-agd"]
+    },
+    {
+      "slug": "rozbiorka-pieca", "service": "rozbiorki", "icon": "fa-fire", "cities": false, "wystawka": false,
+      "name": "Rozbiórka pieca kaflowego", "h1": "Rozbiórka pieca kaflowego",
+      "title": "Rozbiórka pieca kaflowego z wywozem gruzu — kamienice i domy",
+      "desc": "Rozbierzemy piec kaflowy lub kuchnię kaflową w kamienicy albo domu, zabezpieczymy mieszkanie i wywieziemy kafle i gruz do utylizacji.",
+      "lead": "W starych kamienicach piece kaflowe zajmują miejsce i nikt ich już nie używa. Rozbierzemy piec do podłogi, zabezpieczymy przewód kominowy do zamknięcia przez kominiarza i wyniesiemy cały gruz.",
+      "keywords": ["rozbiórka pieca kaflowego", "demontaż pieca", "rozbiórka kuchni kaflowej", "wywóz kafli z pieca"],
+      "items": ["Piece kaflowe pokojowe", "Kuchnie kaflowe i trzony kuchenne", "Kafle, szamot i cegła", "Wywóz gruzu po rozbiórce"],
+      "how": "Po rozbiórce otwór w kominie musi zamknąć kominiarz. Kafle w dobrym stanie możemy odłożyć, jeśli chcesz je zachować albo sprzedać.",
+      "faq": [
+        ["Ile trwa rozbiórka pieca?", "Jeden piec kaflowy rozbieramy i wynosimy zwykle w kilka godzin."],
+        ["Czy można zachować kafle?", "Tak, odkładamy całe kafle, jeśli zaznaczysz to w formularzu."]
+      ],
+      "price": "piec|gruz", "related": ["wywoz-gruzu", "skuwanie-plytek", "oproznianie-domu"]
+    },
+    {
+      "slug": "wywoz-odpadow-zielonych", "service": "odpady", "icon": "fa-leaf", "cities": false, "wystawka": false,
+      "name": "Wywóz odpadów zielonych", "h1": "Wywóz gałęzi, trawy i odpadów zielonych",
+      "title": "Wywóz gałęzi, trawy, liści i odpadów zielonych z posesji i działki",
+      "desc": "Wywóz odpadów zielonych z posesji, działki i ogrodu: gałęzie po przycince, trawa, liście i korzenie. Załadujemy sami i oddamy do kompostowni.",
+      "lead": "Po przycince drzew i sprzątaniu ogrodu zostaje więcej gałęzi i liści, niż zmieści brązowy pojemnik. Załadujemy wszystko do busa z posesji lub działki i oddamy do punktu odbioru odpadów zielonych.",
+      "keywords": ["wywóz gałęzi", "wywóz odpadów zielonych", "odbiór trawy i liści", "wywóz gałęzi z działki", "sprzątanie ogrodu"],
+      "items": ["Gałęzie po przycince", "Trawa, liście i chwasty", "Korzenie i karpy (mniejsze)", "Żywopłot po cięciu", "Odpady zielone z działek ROD"],
+      "how": "Zgromadź odpady w jednym miejscu, do którego może podjechać bus. Gałęzi nie trzeba ciąć na krótko, załadujemy je sami.",
+      "faq": [
+        ["Czy wycinacie drzewa?", "Nie, wycinki nie robimy. Wywozimy gałęzie i odpady po pracach w ogrodzie."],
+        ["Czy odbieracie z działek ROD?", "Tak, jeśli bus może podjechać w pobliże działki."]
+      ],
+      "price": "zielon|gabaryt", "related": ["wywoz-gabarytow", "oproznianie-garazu", "oproznianie-domu"]
+    },
+    {
+      "slug": "oproznianie-piwnicy", "service": "oproznianie", "icon": "fa-stairs", "cities": true, "wystawka": true,
+      "name": "Opróżnianie piwnicy", "h1": "Opróżnianie piwnicy",
+      "title": "Opróżnianie piwnicy i komórki lokatorskiej — z wywozem rzeczy",
+      "desc": "Opróżnimy piwnicę lub komórkę lokatorską: wyniesiemy stare meble, słoiki, opony, rowery i graty po wąskich schodach i oddamy do utylizacji.",
+      "lead": "Piwnice w blokach i kamienicach mają wąskie, niskie przejścia, a rzeczy zbierają się latami. Wyniesiemy wszystko, posegregujemy do utylizacji i zostawimy pustą, zamiataną piwnicę.",
+      "keywords": ["opróżnianie piwnicy", "sprzątanie piwnicy", "wywóz rzeczy z piwnicy", "opróżnienie komórki lokatorskiej", "wywóz gratów z piwnicy"],
+      "items": ["Stare meble i regały", "Słoiki, butelki i kartony", "Opony, rowery i sprzęt sportowy", "Stare AGD i elektronika", "Drewno, węgiel i resztki opału"],
+      "how": "Jeśli chcesz coś zostawić, oznacz to albo odłóż na bok. Zarządcom i wspólnotom opróżniamy też całe ciągi piwnic po lokatorach.",
+      "faq": [
+        ["Czy opróżniacie piwnice dla spółdzielni i wspólnot?", "Tak, opróżniamy piwnice, suszarnie i pomieszczenia wspólne na zlecenie zarządców, z fakturą i zdjęciami przed i po."],
+        ["Czy zabieracie opony?", "Tak, opony oddajemy do punktu, który je przyjmuje. Podaj ich liczbę w formularzu."]
+      ],
+      "price": "opróżni|gabaryt", "related": ["oproznianie-strychu", "oproznianie-garazu", "wywoz-gabarytow"]
+    },
+    {
+      "slug": "oproznianie-strychu", "service": "oproznianie", "icon": "fa-house-chimney", "cities": false, "wystawka": false,
+      "name": "Opróżnianie strychu", "h1": "Opróżnianie strychu i poddasza",
+      "title": "Opróżnianie strychu i poddasza w domu i kamienicy — z wywozem",
+      "desc": "Opróżnimy strych lub poddasze z mebli, kartonów, starych okien i rzeczy zbieranych latami. Zniesiemy wszystko po stromych schodach i wywieziemy.",
+      "lead": "Na strychu lądują rzeczy, których nikt nie chce znosić po stromych schodach. Zrobimy to za Ciebie: opróżnimy poddasze do pustej podłogi, przed sprzedażą domu, remontem albo adaptacją.",
+      "keywords": ["opróżnianie strychu", "sprzątanie strychu", "opróżnianie poddasza", "wywóz rzeczy ze strychu"],
+      "items": ["Meble, skrzynie i walizki", "Kartony z ubraniami i papierami", "Stare okna, drzwi i deski", "Wełna, papa i odpady po dachu (w workach)"],
+      "how": "Podaj w formularzu, jak wygląda wejście na strych (schody, drabina, właz). Od tego zależy, ile osób wyślemy.",
+      "faq": [
+        ["Czy wchodzicie na strych po drabinie?", "Tak, ale rzeczy przez właz znosimy wolniej. Opisz wejście w formularzu, żeby wycena była dokładna."],
+        ["Czy opróżniacie strychy przed adaptacją poddasza?", "Tak, zostawiamy puste poddasze gotowe dla ekipy budowlanej."]
+      ],
+      "price": "opróżni", "related": ["oproznianie-piwnicy", "oproznianie-domu", "oproznianie-garazu"]
+    },
+    {
+      "slug": "oproznianie-garazu", "service": "oproznianie", "icon": "fa-warehouse", "cities": true, "wystawka": true,
+      "name": "Opróżnianie garażu", "h1": "Opróżnianie garażu",
+      "title": "Opróżnianie garażu i komórki — wywóz gratów, opon i starych rzeczy",
+      "desc": "Opróżnimy garaż, komórkę lub szopę: stare meble, opony, części, narzędzia i graty. Wyniesiemy wszystko i zostawimy miejsce na samochód.",
+      "lead": "Garaż, w którym od lat nie mieści się samochód? Wyniesiemy z niego wszystko, co niepotrzebne, posegregujemy do utylizacji, a rzeczy do zachowania odłożymy na bok.",
+      "keywords": ["opróżnianie garażu", "sprzątanie garażu", "wywóz gratów z garażu", "opróżnianie komórki", "opróżnianie szopy"],
+      "items": ["Opony i części samochodowe", "Stare meble i regały", "Narzędzia, puszki i resztki farb (zamknięte)", "Rowery, kosiarki i sprzęt ogrodowy", "Złom i drobne metale"],
+      "how": "Resztki farb i chemii muszą być w zamkniętych opakowaniach. Złom i metale oddajemy do skupu, a gdy jest go dużo, uwzględniamy to w cenie.",
+      "faq": [
+        ["Czy zabieracie resztki farb i chemii?", "Tylko w zamkniętych opakowaniach i w małych ilościach. Inne odpady niebezpieczne trzeba oddać do PSZOK."],
+        ["Czy opróżniacie garaże w zespołach garaży?", "Tak, także boksy w zespołach garażowych, jeśli bus może podjechać."]
+      ],
+      "price": "opróżni|gabaryt", "related": ["oproznianie-piwnicy", "wywoz-gabarytow", "wywoz-odpadow-zielonych"]
+    },
+    {
+      "slug": "oproznianie-domu", "service": "oproznianie", "icon": "fa-house", "cities": false, "wystawka": false,
+      "name": "Opróżnianie domu", "h1": "Opróżnianie domu i siedliska",
+      "title": "Opróżnianie domu, siedliska i domku letniskowego — przed sprzedażą lub remontem",
+      "desc": "Opróżnimy cały dom, siedlisko albo domek letniskowy: meble, AGD, piwnicę, strych i budynki gospodarcze. Przed sprzedażą, remontem lub po spadku.",
+      "lead": "Dom to zwykle kilka pomieszczeń do opróżnienia naraz: mieszkalna część, piwnica, strych, garaż i budynki gospodarcze. Zaplanujemy to jako jedno zlecenie z jedną ceną i jednym terminem.",
+      "keywords": ["opróżnianie domu", "opróżnienie domu po spadku", "opróżnianie siedliska", "opróżnianie domku letniskowego", "likwidacja wyposażenia domu"],
+      "items": ["Meble i wyposażenie wszystkich pomieszczeń", "AGD i RTV", "Piwnica, strych i garaż", "Budynki gospodarcze, szopy i obory", "Domki letniskowe przed sprzedażą"],
+      "how": "Większe domy opróżniamy w 1–2 dni. Możesz przekazać nam klucze, a wyślemy zdjęcia przed i po każdego pomieszczenia.",
+      "faq": [
+        ["Czy opróżniacie domy na wsi i siedliska?", "Tak, także na wsiach i w siedliskach daleko od drogi, jeśli bus może podjechać."],
+        ["Czy mogę nie być na miejscu?", "Tak. Wystarczą klucze i lista rzeczy do zachowania, a resztę zrobimy sami i prześlemy zdjęcia."]
+      ],
+      "price": "opróżni", "related": ["oproznianie-mieszkania-po-zmarlym", "oproznianie-strychu", "rozbiorka-pieca"]
+    },
+    {
+      "slug": "oproznianie-mieszkania-po-zmarlym", "service": "oproznianie", "icon": "fa-hand-holding-heart", "cities": true, "wystawka": false,
+      "name": "Opróżnianie mieszkania po zmarłym", "h1": "Opróżnianie mieszkania po bliskiej osobie",
+      "title": "Opróżnianie mieszkania po zmarłym — z szacunkiem, dyskretnie, w jeden dzień",
+      "desc": "Pomożemy opróżnić mieszkanie po zmarłej bliskiej osobie: z szacunkiem i dyskrecją, z odłożeniem pamiątek i dokumentów. Także bez Twojej obecności.",
+      "lead": "Opróżnianie mieszkania po bliskiej osobie to trudny moment. Zrobimy to spokojnie i z szacunkiem: odłożymy dokumenty, zdjęcia i pamiątki, rzeczy w dobrym stanie przekażemy dalej, a resztę oddamy do utylizacji.",
+      "keywords": ["opróżnianie mieszkania po zmarłym", "likwidacja mieszkania po zmarłej osobie", "opróżnianie mieszkania po rodzicach", "opróżnianie mieszkania po spadku"],
+      "items": ["Odłożenie dokumentów, zdjęć i pamiątek", "Wyniesienie mebli, AGD i ubrań", "Przekazanie rzeczy w dobrym stanie dalej", "Opróżnienie piwnicy i komórki", "Przygotowanie mieszkania do sprzedaży lub wynajmu"],
+      "how": "Możesz być na miejscu albo przekazać nam klucze. Przed wyniesieniem rzeczy przeglądamy szuflady i szafy, a znalezione dokumenty i pamiątki odkładamy w jedno miejsce.",
+      "faq": [
+        ["Czy muszę być obecny przy opróżnianiu?", "Nie. Wiele rodzin mieszka daleko, więc pracujemy z kluczami i wysyłamy zdjęcia przed i po."],
+        ["Co z dokumentami i pamiątkami?", "Odkładamy je w jedno miejsce albo pakujemy do kartonów, które zostawiamy lub wysyłamy rodzinie."],
+        ["Czy wystawiacie fakturę dla spadkobierców lub biura nieruchomości?", "Tak, paragon albo fakturę VAT na wskazaną osobę lub firmę."]
+      ],
+      "price": "opróżni", "related": ["oproznianie-domu", "wywoz-mebli", "oproznianie-piwnicy"]
+    },
+    {
+      "slug": "transport-mebli", "service": "transport", "icon": "fa-dolly", "cities": true, "wystawka": false,
+      "name": "Transport mebli", "h1": "Transport mebli z wniesieniem",
+      "title": "Transport mebli z wniesieniem na piętro — sklepy, OLX, przeprowadzki",
+      "desc": "Przewieziemy meble ze sklepu, z OLX lub między mieszkaniami i wniesiemy je na piętro. Zabezpieczenie kocami, montaż na życzenie, wywóz starych mebli.",
+      "lead": "Kupiłeś szafę, kanapę albo komplet mebli i sklep nie wnosi na piętro? Odbierzemy meble, zabezpieczymy je kocami, wniesiemy i ustawimy, a starą kanapę czy szafę zabierzemy przy okazji.",
+      "keywords": ["transport mebli", "przewóz mebli", "transport mebli z wniesieniem", "wniesienie mebli na piętro", "transport kanapy", "przewiezienie szafy"],
+      "items": ["Meble ze sklepów meblowych i hurtowni", "Meble z OLX, Allegro i Marketplace", "Pojedyncze meble między mieszkaniami", "Wniesienie na każde piętro", "Skręcenie i ustawienie (na życzenie)"],
+      "how": "Podaj adres odbioru i dostawy, piętra oraz to, czy meble są złożone, czy w paczkach. Jeśli jedziemy w Twoją stronę, sprawdź też tańsze kursy „Po drodze”.",
+      "faq": [
+        ["Czy skręcacie meble z paczek?", "Tak, na życzenie skręcamy meble z paczek po wniesieniu."],
+        ["Czy zabierzecie stary mebel przy dostawie nowego?", "Tak, to jedno zlecenie: wnosimy nowy i wynosimy stary do utylizacji."]
+      ],
+      "price": "transport", "related": ["transport-z-olx", "transport-z-ikea", "transport-agd", "wywoz-wersalki"]
+    },
+    {
+      "slug": "transport-z-olx", "service": "transport", "icon": "fa-tag", "cities": true, "wystawka": false,
+      "name": "Transport z OLX", "h1": "Transport rzeczy kupionych na OLX",
+      "title": "Transport z OLX, Allegro i Marketplace — odbiór od sprzedającego z wniesieniem",
+      "desc": "Odbierzemy kanapę, szafę, lodówkę czy rower od sprzedającego z OLX, Allegro lub Marketplace i przywieziemy pod Twoje drzwi, z wniesieniem na piętro.",
+      "lead": "Znalazłeś okazję na OLX, ale nie masz czym jej przywieźć? Podaj adres sprzedającego i godzinę, a my odbierzemy rzecz, zabezpieczymy ją i wniesiemy do Ciebie, także z innego miasta.",
+      "keywords": ["transport z OLX", "przewóz rzeczy z OLX", "odbiór od sprzedającego", "transport z Allegro", "transport z Marketplace", "przewiezienie kanapy z OLX"],
+      "items": ["Meble: kanapy, szafy, stoły", "AGD: lodówki, pralki, zmywarki", "Rowery, sprzęt sportowy i ogrodowy", "Materiały budowlane i palety", "Rzeczy z innych miast na trasie „Po drodze”"],
+      "how": "Umów się ze sprzedającym na godzinę odbioru i podaj nam jego adres i telefon. Płatność za przedmiot zostaje między Tobą a sprzedającym.",
+      "faq": [
+        ["Czy płacicie sprzedającemu za przedmiot?", "Nie, płatność za przedmiot załatwiasz ze sprzedającym. My odbieramy i przewozimy."],
+        ["Czy odbierzecie rzecz z innego miasta?", "Tak. Najtaniej, gdy jedziemy w tę stronę. Sprawdź kursy „Po drodze”."]
+      ],
+      "price": "transport", "related": ["transport-mebli", "transport-z-ikea", "transport-agd"]
+    },
+    {
+      "slug": "transport-z-ikea", "service": "transport", "icon": "fa-boxes-stacked", "cities": false, "wystawka": false,
+      "name": "Transport ze sklepu meblowego", "h1": "Transport ze sklepu meblowego i marketu budowlanego",
+      "title": "Transport ze sklepu meblowego, IKEA i marketu budowlanego — z wniesieniem",
+      "desc": "Przywieziemy zakupy z IKEA w Gdańsku, sklepów meblowych i marketów budowlanych: meble w paczkach, AGD, płytki, panele i materiały, z wniesieniem.",
+      "lead": "Duże zakupy w IKEA, sklepie meblowym albo markecie budowlanym nie zmieszczą się w samochodzie. Odbierzemy je ze sklepu lub punktu odbioru, przywieziemy i wniesiemy, a na życzenie skręcimy meble.",
+      "keywords": ["transport z IKEA", "transport ze sklepu meblowego", "transport z marketu budowlanego", "dowóz mebli ze sklepu", "transport paneli i płytek"],
+      "items": ["Meble w paczkach z IKEA i sklepów meblowych", "AGD ze sklepów RTV i AGD", "Panele, płytki i materiały z marketów budowlanych", "Palety z hurtowni", "Odbiór z punktów odbioru i magazynów"],
+      "how": "Podaj adres sklepu lub punktu odbioru i numer zamówienia. Jeśli zakupy są opłacone, odbierzemy je za Ciebie.",
+      "faq": [
+        ["Czy odbierzecie zakupy z IKEA w Gdańsku?", "Tak, odbieramy zamówienia z Gdańska i Trójmiasta i przywozimy je na Pomorze Środkowe. Często łączymy to z innymi kursami, więc wychodzi taniej."],
+        ["Czy skręcicie meble?", "Tak, na życzenie skręcamy meble po wniesieniu."]
+      ],
+      "price": "transport", "related": ["transport-mebli", "transport-agd", "transport-z-olx"]
+    },
+    {
+      "slug": "transport-agd", "service": "transport", "icon": "fa-truck-ramp-box", "cities": false, "wystawka": false,
+      "name": "Transport lodówki i pralki", "h1": "Transport lodówki, pralki i AGD z wniesieniem",
+      "title": "Transport lodówki i pralki z wniesieniem — zabierzemy stary sprzęt",
+      "desc": "Przewieziemy lodówkę, pralkę, zmywarkę lub kuchenkę ze sklepu albo od sprzedającego, wniesiemy na piętro i zabierzemy stary sprzęt do utylizacji.",
+      "lead": "Lodówkę trzeba przewozić w pionie, a pralkę z blokadą bębna. Przewieziemy nowy sprzęt prawidłowo, wniesiemy go i ustawimy, a stary od razu zabierzemy do utylizacji.",
+      "keywords": ["transport lodówki", "transport pralki", "przewóz AGD", "wniesienie lodówki na piętro", "dostawa pralki z wniesieniem"],
+      "items": ["Lodówki i zamrażarki (przewóz w pionie)", "Pralki i suszarki", "Zmywarki i kuchenki", "Odbiór starego sprzętu przy dostawie"],
+      "how": "Lodówkę po przewiezieniu odczekaj kilka godzin przed włączeniem, zgodnie z instrukcją producenta. Pralkę przewozimy z blokadą transportową, jeśli ją masz.",
+      "faq": [
+        ["Czy podłączacie pralkę?", "Ustawiamy sprzęt na miejscu. Podłączenie do wody i prądu zostawiamy Tobie albo fachowcowi."],
+        ["Czy zabierzecie starą lodówkę?", "Tak, przy dostawie nowej zabieramy starą do legalnej utylizacji."]
+      ],
+      "price": "transport|AGD", "related": ["wywoz-lodowki", "odbior-pralki", "transport-mebli"]
+    },
+    {
+      "slug": "transport-pianina", "service": "przeprowadzki", "icon": "fa-music", "cities": false, "wystawka": false,
+      "name": "Transport pianina", "h1": "Transport pianina i fortepianu",
+      "title": "Transport pianina i fortepianu — z wniesieniem po schodach",
+      "desc": "Przewieziemy pianino lub fortepian w większej ekipie, z pasami i wózkami, z zabezpieczeniem kocami. Wniesienie i zniesienie po schodach.",
+      "lead": "Pianino waży 200–300 kg i wymaga kilku osób, pasów i wózka. Przeniesiemy je po schodach, zabezpieczymy kocami i ustawimy we wskazanym miejscu.",
+      "keywords": ["transport pianina", "przewóz pianina", "przeprowadzka pianina", "transport fortepianu", "wniesienie pianina"],
+      "items": ["Pianina i pianina cyfrowe", "Fortepiany (po demontażu nóg)", "Organy i ciężkie instrumenty", "Wniesienie i zniesienie po schodach"],
+      "how": "Podaj piętro, czy jest winda i jak szeroka jest klatka. Po transporcie pianino zwykle wymaga strojenia przez stroiciela.",
+      "faq": [
+        ["Ile osób przenosi pianino?", "Zwykle 3–4 osoby, zależnie od wagi i schodów."],
+        ["Czy stroicie pianino po transporcie?", "Nie, strojenie zostawiamy stroicielowi. My dbamy o bezpieczny transport."]
+      ],
+      "price": "przeprowadz", "related": ["transport-sejfu", "przeprowadzka-biura", "transport-mebli"]
+    },
+    {
+      "slug": "transport-sejfu", "service": "przeprowadzki", "icon": "fa-vault", "cities": false, "wystawka": false,
+      "name": "Transport sejfu", "h1": "Transport sejfu i ciężkich ładunków",
+      "title": "Transport sejfu i ciężkich przedmiotów — z wniesieniem po schodach",
+      "desc": "Przewieziemy sejf, szafę pancerną lub inny ciężki przedmiot, z pasami, wózkami i zabezpieczeniem podłóg. Wniesienie i zniesienie po schodach.",
+      "lead": "Sejfy i szafy pancerne ważą od kilkudziesięciu do kilkuset kilogramów. Przewieziemy je w odpowiedniej ekipie, z zabezpieczeniem podłóg i klatki, do domu, biura albo firmy.",
+      "keywords": ["transport sejfu", "przewóz sejfu", "transport szafy pancernej", "transport ciężkich przedmiotów"],
+      "items": ["Sejfy domowe i biurowe", "Szafy pancerne i kasy", "Ciężkie maszyny i urządzenia (do ustalenia)", "Wniesienie po schodach"],
+      "how": "Podaj wagę sejfu, jeśli ją znasz, i opisz drogę: schody, progi, winda. Od tego zależy liczba osób i sprzęt.",
+      "faq": [
+        ["Czy przewieziecie sejf z piętra bez windy?", "Tak, w większej ekipie i z odpowiednim sprzętem. Wycena zależy od wagi i liczby schodów."]
+      ],
+      "price": "przeprowadz|transport", "related": ["transport-pianina", "przeprowadzka-biura"]
+    },
+    {
+      "slug": "przeprowadzka-biura", "service": "przeprowadzki", "icon": "fa-building", "cities": false, "wystawka": false,
+      "name": "Przeprowadzka biura", "h1": "Przeprowadzka biura i firmy",
+      "title": "Przeprowadzka biura i firmy — po godzinach i w weekendy",
+      "desc": "Przeprowadzimy biuro, sklep lub magazyn po godzinach pracy albo w weekend: meble, sprzęt, archiwa i serwerownię. Wywóz starego wyposażenia, faktura VAT.",
+      "lead": "Przeprowadzka biura nie może zatrzymać firmy. Przeniesiemy meble, sprzęt i archiwa po godzinach albo w weekend, tak żeby w poniedziałek wszyscy siedli do pracy w nowym miejscu.",
+      "keywords": ["przeprowadzka biura", "przeprowadzka firmy", "przeprowadzki firm", "przeniesienie biura w weekend", "wywóz mebli biurowych"],
+      "items": ["Biurka, szafy i krzesła", "Komputery, drukarki i sprzęt", "Archiwa i dokumenty w kartonach", "Sklepy i magazyny", "Wywóz starego wyposażenia biura"],
+      "how": "Opisz liczbę stanowisk, piętra i termin. Dla firm robimy oględziny i wycenę na piśmie, a rozliczenie może być na fakturę zbiorczą.",
+      "faq": [
+        ["Czy pracujecie w weekendy i po godzinach?", "Tak, przeprowadzki biur planujemy wtedy, gdy firma nie pracuje."],
+        ["Czy podpisujecie umowy z firmami?", "Tak, także umowy ramowe ze stałym cennikiem. Zobacz ofertę dla firm."]
+      ],
+      "price": "przeprowadz", "related": ["odbior-rtv", "transport-sejfu", "transport-mebli"]
+    }
+  ]
+}
