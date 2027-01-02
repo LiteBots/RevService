@@ -1,0 +1,234 @@
+{
+  "_info": "Usługi dla firm (podstrony B2B). Czyta je serwer (lib/seo/b2b.js), generator strony „Dla firm” (build.pl) i oferta PDF (scripts/build-oferta.js). cities: true = strona ma wersje dla miast z listy „cities”; teksty lokalne są w polu local.",
+  "cities": ["slupsk", "koszalin", "lebork", "gdynia", "gdansk", "szczecin"],
+  "services": [
+    {
+      "slug": "rozladunek-tirow", "name": "Rozładunek tirów i kontenerów", "h1": "Rozładunek tirów i kontenerów", "icon": "fa-truck-moving", "review": "Transport", "cities": true,
+      "title": "Rozładunek tirów i kontenerów — ekipa do rozładunku, także z wniesieniem",
+      "desc": "Ekipa do rozładunku i załadunku tirów, naczep i kontenerów: towar luzem, kartony, meble, palety. Do rampy, do magazynu albo z wniesieniem na piętro. Faktura VAT.",
+      "short": "Tiry, naczepy i kontenery. Pod rampę, do magazynu albo z wniesieniem na piętro.",
+      "lead": "Tir stoi pod firmą, a nie ma kto go rozładować? Przyjedzie nasza ekipa: zdejmie towar z naczepy lub kontenera, ułoży go w magazynie albo wniesie tam, gdzie ma stanąć. Załadunek robimy tak samo.",
+      "items": ["Rozładunek ręczny naczep, solówek i busów", "Rozładunek kontenerów z towarem luzem i w kartonach", "Załadunek i układanie towaru na naczepie", "Przeniesienie towaru do magazynu, sklepu lub na zaplecze", "Wniesienie na piętro, także bez windy", "Układanie na paletach, sortowanie i liczenie sztuk według listy", "Zabranie pustych kartonów i folii po rozładunku (na życzenie)"],
+      "variants": [
+        ["Rozładunek bez wniesienia", "Zdejmujemy towar i odstawiamy go przy aucie, na rampie albo na parterze. Najszybsza i najtańsza opcja, gdy dalej radzisz sobie sam."],
+        ["Rozładunek do magazynu", "Przenosimy towar na wskazane miejsce, układamy na paletach lub regałach i rozdzielamy według rodzaju."],
+        ["Rozładunek z wniesieniem", "Wnosimy na piętra, do lokali i pokoi. Przydaje się przy dostawach mebli, wyposażenia hoteli i materiałów na budowę."],
+        ["Załadunek", "Układamy towar na aucie i zabezpieczamy go tak, żeby kierowca mógł ruszać. Także przy zwrotach i wysyłkach."]
+      ],
+      "factors": ["rodzaj towaru: palety, kartony, meble czy sztuki luzem", "liczba sztuk albo palet i waga najcięższego elementu", "czy jest rampa i jak daleko trzeba nosić", "piętro i winda, jeśli towar ma być wniesiony", "pora: dzień roboczy, wieczór lub weekend"],
+      "prepare": "Podaj godzinę podstawienia auta, listę towaru (wystarczy zdjęcie dokumentu dostawy) i informację, czy na miejscu jest rampa, wózek widłowy albo paleciak. Od tego zależy, ile osób wyślemy. Jeśli palety trzeba zdjąć w całości, a na miejscu nie ma sprzętu, napisz o tym od razu: sposób rozładunku ustalimy przed przyjazdem.",
+      "faq": [
+        ["Ile kosztuje rozładunek tira?", "Wyceniamy całe zlecenie, a nie samą godzinę: liczy się ilość towaru, sposób zapakowania, odległość noszenia i wniesienie. Opisz dostawę w formularzu, a cenę dostaniesz przed przyjazdem auta."],
+        ["Czy macie wózek widłowy?", "Napisz, czy towar jest na paletach i jaki sprzęt masz na miejscu. Sposób rozładunku i potrzebny sprzęt potwierdzamy w wycenie, zanim podjedzie auto."],
+        ["Tir przyjeżdża jutro. Zdążycie?", "Zadzwoń: 735 396 534. Pilne rozładunki ustalamy telefonicznie i od razu mówimy, czy mamy wolną ekipę."],
+        ["Co, jeśli kierowca się spóźni?", "Ustalamy to przed zleceniem: umawiamy okno czasowe i zasady oczekiwania, żeby nikt nie był zaskoczony na fakturze."],
+        ["Czy rozładujecie regularne dostawy?", "Tak. Przy stałych dostawach ustalamy dni, stawkę i jednego opiekuna, a rozliczenie może być na jednej fakturze miesięcznej."]
+      ],
+      "keywords": ["rozładunek tirów", "rozładunek tira", "ekipa do rozładunku", "rozładunek kontenerów", "rozładunek kontenera", "ręczny rozładunek towaru", "rozładunek naczepy", "załadunek i rozładunek", "ludzie do rozładunku", "rozładunek palet", "rozładunek z wniesieniem", "pomoc przy rozładunku"],
+      "related": ["przeladunek-towaru", "ekipa-do-noszenia", "relokacja-magazynu", "wniesienie-materialow-budowlanych"],
+      "industries": ["dla-spedycji-i-przewoznikow", "dla-sklepow-internetowych-i-magazynow", "dla-sklepow-meblowych-i-agd", "dla-hurtowni-budowlanych"],
+      "local": {
+        "slupsk": "Najwięcej dostaw całopojazdowych w okolicy trafia do firm w samym Słupsku oraz do zakładów i magazynów w Redzikowie, Włynkówku i Kobylnicy. Mamy tam kilkanaście minut z bazy, więc łatwo dopasować się do godziny, o której podjedzie auto, a przy opóźnieniu po prostu przesunąć przyjazd ekipy.",
+        "koszalin": "Do Koszalina jedziemy S6, dlatego rozładunek najlepiej umówić z oknem co najmniej godziny. Dostawy w terenach przemysłowych i w sklepach w centrum różnią się dojściem: w pierwszym przypadku zwykle jest plac, w drugim trzeba nosić od ulicy i to uwzględniamy w liczbie osób.",
+        "lebork": "W Lęborku tir często nie podjedzie pod same drzwi: w ścisłym centrum są wąskie ulice, a poza nim place bez rampy. Podaj, gdzie auto może stanąć, a policzymy odległość noszenia i liczbę osób jeszcze przed dostawą.",
+        "gdynia": "Gdynia to miasto portowe, więc oprócz naczep pytacie tu o kontenery z towarem luzem. Taki rozładunek trwa dłużej niż zdjęcie palet, dlatego poprosimy o listę towaru i liczbę kartonów. Ekipę rezerwujemy na cały dzień.",
+        "gdansk": "W Gdańsku i Pruszczu Gdańskim dostawy trafiają zarówno do dużych magazynów, jak i do lokali na nowych osiedlach. Przy magazynie liczy się tempo i kolejność, przy lokalu wniesienie i dojazd. Wyjeżdżamy z bazy rano, więc umów rozładunek z kilkudniowym wyprzedzeniem.",
+        "szczecin": "Rozładunki w Szczecinie, Kołbaskowie i Goleniowie planujemy jako osobny wyjazd albo z partnerem RevSerwis na miejscu. Opłaca się to przy pełnej naczepie, kontenerze lub kilku dostawach jednego dnia. Kontakt i fakturę masz od nas."
+      }
+    },
+    {
+      "slug": "przeladunek-towaru", "name": "Przeładunek towaru", "h1": "Przeładunek towaru z tira na busy", "icon": "fa-right-left", "review": "Transport", "cities": false,
+      "title": "Przeładunek towaru — z tira na busy, przepakowanie palet, awarie w trasie",
+      "desc": "Przeładunek towaru między pojazdami: z tira na busy, z naczepy na naczepę, przepakowanie palet i ratowanie ładunku po awarii. Ekipa z Pomorza, faktura VAT.",
+      "short": "Z tira na busy, przepakowanie palet, pomoc przy awarii i przesuniętym ładunku.",
+      "lead": "Duże auto nie wjedzie pod adres, naczepa się zepsuła albo ładunek przesunął się w trasie? Przełożymy towar na inne auto, przepakujemy palety i dowieziemy ostatni odcinek mniejszym busem.",
+      "items": ["Przeładunek z tira na busy i mniejsze auta", "Przeładunek z naczepy na naczepę po awarii", "Przepakowanie uszkodzonych i przewróconych palet", "Poprawienie i ponowne zabezpieczenie ładunku", "Rozdzielenie jednej dostawy na kilka adresów", "Dowóz ostatniego odcinka tam, gdzie tir nie wjedzie", "Liczenie sztuk i zdjęcia stanu towaru"],
+      "variants": [
+        ["Tir → bus", "Dostawa do centrum, na wąską ulicę albo pod dom. Przekładamy towar i dowozimy go naszym busem, także z wniesieniem."],
+        ["Awaria w trasie", "Przekładamy ładunek na podstawione auto. Potrzebne jest bezpieczne miejsce: parking, plac lub baza, a nie pobocze drogi szybkiego ruchu."],
+        ["Przepakowanie palet", "Rozbieramy przechylone palety, układamy towar od nowa i owijamy folią, żeby magazyn odbiorcy mógł go przyjąć."],
+        ["Podział dostawy", "Rozdzielamy towar według listy i rozwozimy do kilku odbiorców jednego dnia."]
+      ],
+      "factors": ["ilość i waga towaru", "sposób zapakowania i stan palet", "miejsce przeładunku: rampa, plac czy ulica", "czy dowozimy towar dalej i dokąd", "pora i pilność"],
+      "prepare": "Wyślij zdjęcia ładunku na WhatsApp, podaj dokładne miejsce postoju, numery obu aut i kontakt do kierowcy. Dopisz, kto ze strony nadawcy lub ubezpieczyciela ma zgodzić się na ruszenie towaru.",
+      "faq": [
+        ["Czy przyjedziecie na przeładunek awaryjny?", "Tak, jeśli mamy wolną ekipę. W takiej sytuacji nie wypełniaj formularza, tylko zadzwoń: 735 396 534. Od razu powiemy, kiedy możemy być na miejscu."],
+        ["Czy przeładujecie towar na poboczu?", "Nie. Ze względów bezpieczeństwa pracujemy na parkingu, placu albo w bazie. Pomożemy ustalić najbliższe odpowiednie miejsce."],
+        ["Jaki towar przeładowujecie?", "Kartony, meble, AGD, materiały budowlane, towar na paletach. Nie zajmujemy się materiałami niebezpiecznymi (ADR) ani żywymi zwierzętami."],
+        ["Czy zrobicie zdjęcia uszkodzeń?", "Tak. Fotografujemy ładunek przed ruszeniem towaru i po przeładunku, a zdjęcia wysyłamy zleceniodawcy."]
+      ],
+      "keywords": ["przeładunek tir", "przeładunek tirów", "przeładunek towaru", "przeładunek z tira na busa", "przeładunek palet", "przeładunek awaryjny", "przepakowanie palet", "przesunięty ładunek pomoc", "dowóz towaru tam gdzie nie wjedzie tir", "przeładunek Słupsk", "przeładunek Pomorze"],
+      "related": ["rozladunek-tirow", "ekipa-do-noszenia", "relokacja-magazynu"],
+      "industries": ["dla-spedycji-i-przewoznikow", "dla-sklepow-internetowych-i-magazynow", "dla-hurtowni-budowlanych"]
+    },
+    {
+      "slug": "wniesienie-materialow-budowlanych", "name": "Wniesienie materiałów budowlanych", "h1": "Wniesienie materiałów budowlanych na piętro", "icon": "fa-trowel-bricks", "review": "Transport", "cities": true,
+      "title": "Wniesienie materiałów budowlanych na piętro — płyty g-k, płytki, okna, drzwi",
+      "desc": "Wnosimy materiały budowlane na piętro: płyty g-k, płytki, worki, okna, drzwi i panele. Dla hurtowni, deweloperów i ekip remontowych. Także bez windy, faktura VAT.",
+      "short": "Płyty g-k, płytki, worki, okna i drzwi. Na każde piętro, także bez windy.",
+      "lead": "Fachowcy powinni montować, a nie dźwigać. Wniesiemy płyty, płytki, worki, okna i drzwi na właściwe piętra i rozłożymy je po lokalach, zanim Twoja ekipa zacznie pracę.",
+      "items": ["Płyty gipsowo-kartonowe i OSB, profile", "Płytki, kleje, gładzie i wylewki w workach", "Okna, drzwi i ościeżnice", "Panele, deski i listwy", "Wanny, brodziki, kabiny i ceramika", "Rozłożenie materiału po lokalach według listy", "Zniesienie gruzu w workach i odpadów po pracy"],
+      "variants": [
+        ["Wniesienie po dostawie", "Hurtownia rozładowuje towar pod budynkiem, a my wnosimy go na piętro tego samego dnia."],
+        ["Transport i wniesienie", "Odbieramy materiał z hurtowni lub marketu, przywozimy busem i wnosimy. Jeden termin i jedna faktura."],
+        ["Obsługa budowy", "Przyjeżdżamy na kolejne etapy: roznosimy materiał po kondygnacjach, a przy okazji znosimy odpady."]
+      ],
+      "factors": ["rodzaj i ciężar materiału (worki, płyty, elementy ze szkłem)", "liczba sztuk i pięter", "winda: czy jest i czy wolno wozić nią materiał", "szerokość klatki i zakręty, ważne przy długich płytach", "odległość od miejsca rozładunku do wejścia"],
+      "prepare": "Wyślij listę materiału z ilościami i zmierz klatkę, jeśli wnosimy płyty o długości 260 cm lub większej. Sprawdź u zarządcy, czy można używać windy do materiałów. Klatkę i windę zabezpieczamy po uzgodnieniu.",
+      "faq": [
+        ["Jak liczycie cenę wniesienia płyt lub płytek?", "Od ilości, ciężaru, pięter i drogi noszenia. Przy powtarzalnych dostawach możemy ustalić stałą stawkę za sztukę, paletę lub piętro."],
+        ["Czy wnosicie bez windy?", "Tak. Wtedy wysyłamy większą ekipę, a cena uwzględnia liczbę pięter."],
+        ["Czy hurtownia może zlecać Wam wniesienie u swoich klientów?", "Tak. Ustalamy stawki, zakres i sposób przekazywania zleceń, a hurtownia dolicza wniesienie do swojej oferty."],
+        ["Co, jeśli płyta nie mieści się na klatce?", "Dlatego prosimy o wymiary przed przyjazdem. Jeżeli wniesienie klatką jest niemożliwe, powiemy o tym przy wycenie, a nie na budowie."]
+      ],
+      "keywords": ["wniesienie materiałów budowlanych", "wnoszenie płyt gipsowych na piętro", "wniesienie płyt g-k", "wniesienie płytek na piętro", "wniesienie okien na piętro", "wniesienie drzwi", "wnoszenie worków z cementem", "roznoszenie materiałów na budowie", "tragarze na budowę", "transport materiałów budowlanych z wniesieniem"],
+      "related": ["ekipa-do-noszenia", "rozladunek-tirow", "odbior-gabarytow-dla-firm"],
+      "industries": ["dla-hurtowni-budowlanych", "dla-deweloperow-i-ekip-remontowych", "dla-producentow-kuchni-i-stolarzy"],
+      "local": {
+        "slupsk": "W Słupsku najczęściej wnosimy materiał do czteropiętrowych bloków bez windy i do kamienic w centrum z krętymi schodami. Pełna płyta 260 cm nie wszędzie skręci na półpiętrze, dlatego przy starszych budynkach prosimy o zdjęcie klatki. Na nowych osiedlach w Kobylnicy i Siemianicach problemem bywa z kolei nieutwardzony dojazd.",
+        "koszalin": "W Koszalinie pracujemy i na nowych inwestycjach, i w blokach w trakcie remontu. Przy kilku lokalach w jednym budynku opłaca się zebrać materiał na jeden dzień: dojazd liczymy raz, a ekipa roznosi wszystko według listy lokali.",
+        "lebork": "W Lęborku łączymy wniesienie z odbiorem materiału w hurtowni, bo jeden bus zwykle wystarcza na remont mieszkania. Do domów w gminie Nowa Wieś Lęborska wnosimy na poddasza, gdzie najtrudniejsze są wąskie schody i długie płyty.",
+        "gdynia": "W wysokich blokach na Chyloni i Karwinach najważniejsze pytanie brzmi: czy zarządca pozwala wozić materiał windą i czy zmieści się w niej płyta. W modernistycznych kamienicach w Śródmieściu windy często nie ma, więc wysyłamy więcej osób.",
+        "gdansk": "Na nowych osiedlach na Jasieniu i Ujeścisku wnosimy materiał do wielu lokali naraz, często w ustalonych przez dewelopera godzinach. W falowcach na Przymorzu dochodzi długi korytarz, a we Wrzeszczu kamienice bez windy. Każdy z tych przypadków liczymy inaczej.",
+        "szczecin": "Wysokie śródmiejskie kamienice w Szczecinie oznaczają dużo schodów i mało miejsca do postoju. Zlecenia planujemy tu na pełny dzień, najlepiej z całym materiałem na etap remontu, a nie z pojedynczą paletą."
+      }
+    },
+    {
+      "slug": "montaz-dla-firm", "name": "Montaż i demontaż wyposażenia", "h1": "Montaż i demontaż mebli dla firm", "icon": "fa-screwdriver-wrench", "review": "Przeprowadzki", "cities": true,
+      "title": "Montaż mebli dla firm — biura, hotele, sklepy, regały i stoiska",
+      "desc": "Montaż i demontaż mebli biurowych, hotelowych i sklepowych, regałów i stoisk. Z dostawą, wniesieniem i wywozem starego wyposażenia. Po godzinach i w weekendy, faktura VAT.",
+      "short": "Meble biurowe, hotelowe i sklepowe, regały, stoiska. Z wniesieniem i wywozem starych.",
+      "lead": "Rozładujemy meble, wniesiemy je, skręcimy i ustawimy według planu, a stare zdemontujemy i zabierzemy. Bez umawiania osobno kierowcy, tragarzy i montażysty.",
+      "items": ["Biurka, szafy, krzesła i meble gabinetowe", "Łóżka, szafy i stoliki do pokoi hotelowych", "Regały magazynowe i archiwalne", "Regały, lady i wyposażenie sklepów", "Szafki szatniowe, ławki i wyposażenie szkół", "Stoiska targowe i proste zabudowy", "Demontaż i wyniesienie starego wyposażenia"],
+      "variants": [
+        ["Sam montaż", "Meble są już na miejscu, a my skręcamy je według instrukcji i ustawiamy według planu."],
+        ["Dostawa, wniesienie i montaż", "Odbieramy towar od producenta albo z tira, wnosimy, montujemy i zabieramy opakowania."],
+        ["Wymiana wyposażenia", "Demontujemy i wynosimy stare meble, a w ich miejsce od razu stawiamy nowe. Pokój po pokoju, piętro po piętrze."],
+        ["Demontaż", "Rozkręcamy regały, lady i zabudowy przy likwidacji, remoncie lub przeniesieniu lokalu."]
+      ],
+      "factors": ["liczba i rodzaj mebli", "czy jest instrukcja i komplet okuć", "piętro, winda i odległość noszenia", "mocowanie do ścian i rodzaj podłoża", "praca w godzinach otwarcia, po godzinach albo w weekend"],
+      "prepare": "Wyślij listę mebli z linkami lub nazwami modeli i plan ustawienia. Sprawdź, czy ściany można wiercić. Podłączeń elektrycznych, gazowych i wodnych nie wykonujemy: zostawiamy je fachowcom z uprawnieniami i dopasowujemy się do ich terminu.",
+      "faq": [
+        ["Czy montujecie meble różnych producentów?", "Tak, według instrukcji producenta. Przy meblach używanych bez instrukcji poproś o oględziny albo wyślij zdjęcia."],
+        ["Czy możecie pracować po zamknięciu lokalu?", "Tak, montaż w sklepach, biurach i hotelach planujemy wieczorem lub w weekend, jeśli tak jest wygodniej."],
+        ["Czy zabieracie kartony i folię?", "Tak, jeśli zaznaczysz to w zapytaniu. Doliczamy to w wycenie, a nie na miejscu."],
+        ["Czy wieszacie szafki i mocujecie regały do ścian?", "Tak, po sprawdzeniu podłoża. Przy regałach wysokiego składowania trzymamy się instrukcji i wytycznych producenta."]
+      ],
+      "keywords": ["montaż mebli dla firm", "montaż mebli biurowych", "montaż mebli hotelowych", "montaż regałów magazynowych", "montaż wyposażenia sklepów", "montaż regałów sklepowych", "demontaż mebli biurowych", "demontaż regałów", "ekipa montażowa", "montaż stoisk targowych", "skręcanie mebli dla firm"],
+      "related": ["rozladunek-tirow", "relokacja-magazynu", "likwidacja-lokali", "ekipa-do-noszenia"],
+      "industries": ["dla-hoteli-i-pensjonatow", "dla-biur-i-urzedow", "dla-sieci-handlowych", "dla-szkol-i-przedszkoli", "dla-sklepow-meblowych-i-agd"],
+      "local": {
+        "slupsk": "W Słupsku bez trudu dzielimy montaż na krótsze etapy: jednego dnia pierwsze piętro biura, następnego kolejne. Ekipa ma do Ciebie kilkanaście minut, więc brakujące okucia lub przesunięta dostawa nie blokują całego planu.",
+        "koszalin": "W Koszalinie najlepiej sprawdza się montaż w jeden pełny dzień: rano wniesienie, potem skręcanie, na koniec wywóz opakowań. Przy większych biurach lub kilku klasach szkolnych planujemy dwa dni z rzędu.",
+        "lebork": "Do Lęborka przyjeżdżamy z kompletem narzędzi i materiałem do mocowania, bo to często pojedyncze zlecenia: kilka regałów, lada, wyposażenie gabinetu. Możemy połączyć je z odbiorem starych mebli za jednym przyjazdem.",
+        "gdynia": "W gdyńskich biurowcach montaż zwykle trzeba zgłosić administracji: godziny dostaw, winda towarowa, lista osób. Podaj nam te zasady w zapytaniu, a przyślemy dane ekipy i dopasujemy się do okna dostawy.",
+        "gdansk": "W Gdańsku montujemy wyposażenie biur, lokali usługowych i mieszkań pod wynajem. Przy kilku lokalach w jednym budynku pracujemy seriami, na przykład wszystkie kuchnie stołowe i łóżka po kolei, co skraca czas i obniża koszt sztuki.",
+        "szczecin": "Do Szczecina jedziemy na montaże, które wypełnią co najmniej jeden dzień: piętro biura, pensjonat, wyposażenie sklepu. Mniejsze zlecenia możemy zrealizować z partnerem na miejscu, na tych samych warunkach."
+      }
+    },
+    {
+      "slug": "ekipa-do-noszenia", "name": "Ekipa do noszenia na godziny", "h1": "Ekipa do noszenia na godziny", "icon": "fa-people-carry-box", "review": "Przeprowadzki", "cities": true,
+      "title": "Ekipa do noszenia na godziny — tragarze dla firm, wnoszenie i znoszenie",
+      "desc": "Tragarze na godziny dla firm: noszenie, wnoszenie, przestawianie i pomoc przy dostawach. Bez zatrudniania, z fakturą VAT. Słupsk, Pomorze i cała Polska.",
+      "short": "Tragarze na kilka godzin lub cały dzień. Noszenie, przestawianie, pomoc przy dostawie.",
+      "lead": "Potrzebujesz kilku par rąk na dziś, na dostawę albo na inwentaryzację? Przyjedzie ekipa, która umie nosić ciężkie rzeczy i ma pasy oraz wózki. Bez rekrutacji, umów i szkolenia nowych osób.",
+      "items": ["Wnoszenie i znoszenie mebli, sprzętu i towaru", "Przestawianie wyposażenia w biurze, sklepie i hali", "Pomoc przy dostawie, gdy brakuje ludzi", "Przenoszenie kartonów i archiwów między piętrami", "Przygotowanie sali: stoły, krzesła, scena", "Porządkowanie zaplecza i magazynu", "Pomoc kierowcy, który przyjechał sam"],
+      "variants": [
+        ["Na kilka godzin", "Jedna dostawa, kilka ciężkich rzeczy lub szybkie przestawienie mebli."],
+        ["Na cały dzień", "Remont, inwentaryzacja, przebudowa sklepu albo przygotowanie wydarzenia."],
+        ["Stale, w ustalone dni", "Ta sama pora i zakres co tydzień lub co miesiąc, rozliczane zbiorczo."]
+      ],
+      "factors": ["liczba osób i godzin", "ciężar i rodzaj rzeczy", "piętra i winda", "dojazd z bazy", "wieczór, weekend lub praca w nocy"],
+      "prepare": "Napisz, co trzeba przenieść, ile waży najcięższa rzecz i kto na miejscu wskaże zakres pracy. Uprzedź nas o wymaganiach BHP w Twoim zakładzie: buty ochronne, kaski, kamizelki, szkolenie przy wejściu.",
+      "faq": [
+        ["Na ile godzin minimum można zamówić ekipę?", "Minimalny czas zależy od dojazdu i podajemy go w wycenie. Na miejscu, w Słupsku, przyjeżdżamy także do krótkich zleceń."],
+        ["Czy to praca tymczasowa?", "Nie. Zlecasz nam usługę, a my odpowiadamy za jej wykonanie i organizację ekipy. Dostajesz fakturę VAT."],
+        ["Czy przeniesiecie sejf, piec albo maszynę?", "Często tak, ale musimy znać wagę, wymiary i drogę. Przy bardzo ciężkich rzeczach najpierw robimy oględziny."],
+        ["Czy ekipa ma swój sprzęt?", "Przyjeżdżamy z pasami, wózkami i kocami. Jeśli potrzebne jest coś więcej, ustalamy to w wycenie."]
+      ],
+      "keywords": ["ekipa do noszenia", "tragarze", "tragarze na godziny", "tragarze dla firm", "ludzie do noszenia", "pomoc przy noszeniu", "pracownicy do noszenia na godziny", "wnoszenie i znoszenie", "wynajem tragarzy", "pomoc przy przestawianiu mebli", "ekipa do przenoszenia ciężkich rzeczy"],
+      "related": ["rozladunek-tirow", "wniesienie-materialow-budowlanych", "montaz-dla-firm"],
+      "industries": ["dla-eventow-i-targow", "dla-zakladow-produkcyjnych", "dla-placowek-medycznych", "dla-biur-i-urzedow"],
+      "local": {
+        "slupsk": "Słupsk to nasza baza, więc właśnie tu najłatwiej zamówić ekipę na krótko: do jednej dostawy, przestawienia biura czy zniesienia kilku ciężkich rzeczy. Dojazd w mieście to zwykle 10–20 minut i nie trzeba rezerwować całego dnia.",
+        "koszalin": "Do Koszalina wysyłamy ekipę od kilku godzin pracy w górę, bo sam dojazd zajmuje około godziny. Jeśli masz drobne prace w dwóch miejscach, na przykład w sklepie i w magazynie, połącz je w jeden dzień.",
+        "lebork": "Lębork leży na naszej stałej trasie w stronę Trójmiasta, dlatego krótsze zlecenia łączymy z przejazdem. Im bardziej elastyczna godzina, tym łatwiej o dobrą cenę.",
+        "gdynia": "W Gdyni ekipę zamawiają firmy, które mają własny transport, ale brakuje im ludzi do noszenia: przy przeprowadzce działu, dostawie do wieżowca, przygotowaniu wydarzenia. Rezerwuj co najmniej kilka dni wcześniej, bo wyjazd zajmuje nam cały dzień.",
+        "gdansk": "Gdańskie zlecenia to najczęściej pełny dzień pracy: długie korytarze falowców, kamienice bez windy albo hala, w której trzeba przestawić wyposażenie. Podaj piętra i odległości, a dobierzemy liczbę osób.",
+        "szczecin": "Do Szczecina ekipę z bazy wysyłamy przy pracach na co najmniej jeden pełny dzień. Przy krótszych sprawdzamy dostępność partnera na miejscu i mówimy o tym otwarcie w wycenie."
+      }
+    },
+    {
+      "slug": "likwidacja-lokali", "name": "Likwidacja i opróżnianie lokali", "h1": "Likwidacja sklepów, biur i lokali", "icon": "fa-store-slash", "review": "Opróżnianie", "cities": false,
+      "title": "Likwidacja sklepu, biura i lokalu — demontaż, opróżnienie, wywóz",
+      "desc": "Likwidacja lokali użytkowych: demontaż regałów i lad, opróżnienie sklepu, biura lub restauracji, wywóz wyposażenia i sprzątanie przed zdaniem kluczy. Faktura VAT.",
+      "short": "Demontaż, opróżnienie, wywóz i sprzątanie przed zdaniem kluczy.",
+      "lead": "Kończy się umowa najmu, a w lokalu stoją regały, lady i zapasy? Rozkręcimy wyposażenie, wyniesiemy wszystko, przewieziemy to, co zostaje, a resztę zabierzemy. Lokal oddasz pusty i w terminie.",
+      "items": ["Demontaż regałów, lad, ścianek i zabudów", "Opróżnienie sali sprzedaży, zaplecza, biura i piwnicy", "Przewóz towaru i wyposażenia do nowego lokalu lub magazynu", "Wywóz mebli, sprzętu i odpadów", "Zdjęcie szyldów i oklejenia w zasięgu bezpiecznej pracy", "Skuwanie i rozbiórki, gdy trzeba przywrócić stan pierwotny", "Sprzątanie i zdjęcia lokalu przed oddaniem kluczy"],
+      "variants": [
+        ["Opróżnienie", "Lokal ma być pusty. Wynosimy, sortujemy i wywozimy wszystko, czego nie zatrzymujesz."],
+        ["Przeniesienie i opróżnienie", "Część rzeczy jedzie do nowego miejsca, część na wywóz. Wystarczy lista albo naklejki w dwóch kolorach."],
+        ["Przywrócenie stanu pierwotnego", "Dodatkowo demontujemy zabudowy, ścianki i okładziny zgodnie z protokołem najmu."]
+      ],
+      "factors": ["powierzchnia i ilość wyposażenia", "co zostaje, co jedzie dalej, a co na wywóz", "piętro, dojazd i godziny dostaw w galerii lub centrum", "zakres rozbiórek i sprzątania", "termin zdania lokalu"],
+      "prepare": "Wyślij zdjęcia każdego pomieszczenia, datę zdania lokalu i wymagania wynajmującego. Media (prąd, gaz, woda, chłodnictwo) powinien wcześniej odłączyć fachowiec z uprawnieniami. Dokumenty z danymi osobowymi oddziel od reszty rzeczy.",
+      "faq": [
+        ["Ile trwa likwidacja sklepu?", "Mały lokal zwykle opróżniamy w jeden dzień, większe dzielimy na etapy. Termin podajemy po zdjęciach lub oględzinach."],
+        ["Czy odkupujecie wyposażenie?", "Rzeczy w dobrym stanie warto najpierw wystawić na sprzedaż. Możemy je przewieźć do kupującego. W wycenie rozdzielamy to, co ma wartość, od tego, co idzie na wywóz."],
+        ["Czy pracujecie w galerii handlowej?", "Tak, w godzinach, które wyznaczy administracja, także po zamknięciu. Potrzebujemy zasad wjazdu i zgody na prace."],
+        ["Co z lodówkami, ladami chłodniczymi i elektroniką?", "Zabieramy je osobno, bo to elektroodpady. Urządzenia chłodnicze muszą być wcześniej odłączone przez serwis."]
+      ],
+      "keywords": ["likwidacja sklepu", "likwidacja biura", "likwidacja lokalu", "opróżnianie lokali użytkowych", "opróżnianie sklepu", "opróżnianie biura", "demontaż wyposażenia sklepu", "wywóz wyposażenia sklepu", "przywrócenie lokalu do stanu pierwotnego", "opróżnienie lokalu przed zdaniem", "likwidacja restauracji"],
+      "related": ["montaz-dla-firm", "odbior-gabarytow-dla-firm", "relokacja-magazynu"],
+      "industries": ["dla-sieci-handlowych", "dla-gastronomii", "dla-komornikow-i-syndykow", "dla-biur-i-urzedow"]
+    },
+    {
+      "slug": "odbior-gabarytow-dla-firm", "name": "Stały odbiór gabarytów", "h1": "Stały odbiór gabarytów dla firm i wspólnot", "icon": "fa-calendar-check", "review": "Odbiór odpadów", "cities": false,
+      "title": "Stały odbiór gabarytów dla firm, wspólnot i zarządców — raz w miesiącu",
+      "desc": "Regularny odbiór gabarytów z altan, klatek, piwnic i zapleczy: raz w miesiącu lub według harmonogramu. Wynosimy sami, zdjęcia przed i po, zbiorcza faktura.",
+      "short": "Altany, klatki, piwnice i zaplecza. Raz w miesiącu albo według harmonogramu.",
+      "lead": "Stare kanapy pod altaną, meble na klatce, sprzęt na zapleczu. Zamiast dzwonić za każdym razem, ustal z nami stały dzień odbioru. Przyjeżdżamy, wynosimy, zabieramy i wysyłamy zdjęcia.",
+      "items": ["Meble, materace i dywany", "Rzeczy porzucone na klatkach, w piwnicach i suszarniach", "Gabaryty z altan śmietnikowych", "AGD, RTV i elektronika, odbierane osobno", "Wyposażenie pokoi hotelowych i biur", "Drobny gruz w workach po uzgodnieniu", "Zamiecenie miejsca po odbiorze"],
+      "variants": [
+        ["Stały dzień w miesiącu", "Objeżdżamy wskazane adresy według harmonogramu i zabieramy to, co się uzbierało, do ustalonego limitu."],
+        ["Na zgłoszenie", "Wysyłasz zdjęcie i adres, a my przyjeżdżamy w umówionym czasie. Stawki są ustalone z góry."],
+        ["Akcja porządkowa", "Jednorazowe opróżnienie piwnic, strychów i pomieszczeń wspólnych, na przykład przed kontrolą lub remontem."]
+      ],
+      "factors": ["liczba adresów i odległości między nimi", "częstotliwość i przewidywana ilość", "rodzaj rzeczy: meble, elektrosprzęt, gruz", "wynoszenie z piwnic i pięter", "zasady przekazania odpadów dla Twojej firmy"],
+      "prepare": "Przygotuj listę adresów z dostępem (kody, klucze, kontakt do dozorcy) i zasady oznaczania rzeczy porzuconych. Zanim opróżnimy piwnice lub klatki, zarządca powinien powiadomić mieszkańców i wyznaczyć termin na zabranie własnych rzeczy.",
+      "faq": [
+        ["Czy zastępujecie gminny odbiór odpadów?", "Nie. Uzupełniamy go: zabieramy gabaryty, które zalegają między terminami gminnymi albo których gmina nie odbierze, bo trzeba je najpierw wynieść."],
+        ["Jak rozliczacie stałą współpracę?", "Według ustalonych stawek, z jedną fakturą miesięczną. Limit i dopłaty za większą ilość wpisujemy do umowy."],
+        ["Czego nie zabieracie?", "Odpadów niebezpiecznych, na przykład azbestu, chemikaliów i odpadów medycznych. Do tego potrzebna jest wyspecjalizowana firma."],
+        ["Czy dostaniemy zdjęcia?", "Tak. Po odbiorze wysyłamy zdjęcia miejsca przed i po, z podziałem na adresy."]
+      ],
+      "keywords": ["odbiór gabarytów dla firm", "wywóz gabarytów dla wspólnot", "wywóz gabarytów wspólnota mieszkaniowa", "stały odbiór gabarytów", "wywóz mebli z firmy", "opróżnianie piwnic wspólnota", "wywóz rzeczy z klatki schodowej", "sprzątanie altany śmietnikowej z gabarytów", "wywóz gabarytów spółdzielnia", "odbiór starych mebli biurowych"],
+      "related": ["likwidacja-lokali", "ekipa-do-noszenia", "montaz-dla-firm"],
+      "industries": ["dla-zarzadcow-i-wspolnot", "dla-hoteli-i-pensjonatow", "dla-apartamentow-na-wynajem", "dla-biur-nieruchomosci"]
+    },
+    {
+      "slug": "relokacja-magazynu", "name": "Relokacja magazynów i hal", "h1": "Relokacja magazynu i wyposażenia hali", "icon": "fa-warehouse", "review": "Przeprowadzki", "cities": false,
+      "title": "Relokacja magazynu i hali — przeniesienie towaru, regałów i wyposażenia",
+      "desc": "Przeprowadzka magazynu: przeniesienie towaru, demontaż i montaż regałów, przestawianie wyposażenia hali i porządkowanie. Etapami, z listą lokalizacji. Faktura VAT.",
+      "short": "Towar, regały i wyposażenie. Etapami, żeby firma mogła dalej wysyłać zamówienia.",
+      "lead": "Przenosisz magazyn, zmieniasz układ hali albo oddajesz część powierzchni? Spakujemy towar, rozkręcimy regały, przewieziemy i złożymy wszystko w nowym miejscu według Twojej listy.",
+      "items": ["Pakowanie, etykietowanie i przenoszenie towaru", "Demontaż i montaż regałów", "Transport między magazynami", "Przestawianie stołów, szaf i wyposażenia hali", "Pomoc przy inwentaryzacji i zmianie układu", "Porządkowanie zaplecza i wywóz zbędnych rzeczy", "Przygotowanie pustej hali do zdania"],
+      "variants": [
+        ["Przeprowadzka etapami", "Przenosimy strefę po strefie, więc część magazynu cały czas działa."],
+        ["Przeprowadzka w weekend", "Zaczynamy po ostatniej wysyłce, a kończymy przed pierwszą zmianą. Dla mniejszych magazynów."],
+        ["Zmiana układu na miejscu", "Bez przeprowadzki: opróżniamy regały, przestawiamy je i odkładamy towar według nowej mapy."]
+      ],
+      "factors": ["liczba palet, kartonów i miejsc składowania", "rodzaj i wysokość regałów", "odległość między lokalizacjami", "sprzęt dostępny na miejscu", "czas, w którym magazyn może stać"],
+      "prepare": "Przygotuj mapę lub listę lokalizacji towaru, wymiary regałów i instrukcje producenta. Napisz, jaki sprzęt jest na miejscu. Maszyny podłączone do instalacji odłącza serwis, a przed przeniesieniem bardzo ciężkich urządzeń robimy oględziny.",
+      "faq": [
+        ["Czy firma może działać podczas przeprowadzki?", "Tak, jeśli podzielimy ją na strefy. Ustalamy kolejność tak, żeby najczęściej wysyłany towar przenieść na początku lub na końcu, zależnie od Twojego planu."],
+        ["Czy przenosicie maszyny?", "Lżejsze urządzenia i wyposażenie tak. Ciężkie maszyny oceniamy po oględzinach i mówimy wprost, jeśli potrzebna jest firma z dźwigiem."],
+        ["Jak pilnujecie, żeby nic nie zginęło?", "Pracujemy na liście lub etykietach: każda paleta i karton mają numer oraz miejsce docelowe, a stan potwierdzamy zdjęciami."],
+        ["Czy zabierzecie stare regały?", "Tak, zdemontujemy je i wywieziemy albo przewieziemy w nowe miejsce."]
+      ],
+      "keywords": ["relokacja magazynu", "przeprowadzka magazynu", "przeniesienie magazynu", "przeprowadzka hali", "demontaż regałów magazynowych", "przestawianie regałów", "przeprowadzka hurtowni", "przeprowadzka warsztatu", "porządkowanie magazynu", "pomoc przy inwentaryzacji", "przestawianie wyposażenia hali"],
+      "related": ["rozladunek-tirow", "montaz-dla-firm", "przeladunek-towaru"],
+      "industries": ["dla-sklepow-internetowych-i-magazynow", "dla-zakladow-produkcyjnych", "dla-sieci-handlowych", "dla-hurtowni-budowlanych"]
+    }
+  ]
+}

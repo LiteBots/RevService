@@ -1,0 +1,96 @@
+{
+  "_info": "6 usług RevSerwis. Czyta je generator stron statycznych (build.pl) i serwer (lib/seo) — jedno źródło prawdy. cityTitle: tytuł strony usługa × miasto ({city} = nazwa miasta).",
+  "services": [
+    {
+      "key": "przeprowadzki", "page": "przeprowadzki.html", "city": "przeprowadzki", "form": "przeprowadzka", "icon": "fa-truck-ramp-box",
+      "name": "Przeprowadzki", "h1city": "Przeprowadzki", "title": "Przeprowadzki Słupsk, Pomorze i cała Polska",
+      "cityTitle": "Przeprowadzki {city} — mieszkania, domy i biura, wycena do 24 h",
+      "short": "Mieszkania, domy i biura. Krajowe i zagraniczne.",
+      "review": "Przeprowadzki",
+      "scope": ["Pakowanie i kartony", "Demontaż i montaż mebli", "Zabezpieczenie folią i kocami", "Pianina i sejfy", "Przeprowadzki biur", "Przeprowadzki zagraniczne"],
+      "lead": "Przewieziemy mieszkanie, dom albo biuro: spakujemy, rozkręcimy meble, zabezpieczymy je i złożymy na miejscu. Dokładną cenę dostaniesz do 24 godzin od wysłania listy rzeczy.",
+      "includes": ["Bus z ekipą 2–4 osób, pasy, wózki i koce", "Demontaż i montaż szaf, łóżek i zabudów", "Zabezpieczenie folią stretch, kocami i kartonami", "Wniesienie i zniesienie z każdego piętra, także bez windy", "Pakowanie przez ekipę i kartony od nas (na życzenie)", "Wywóz niepotrzebnych rzeczy po przeprowadzce"],
+      "faq": [
+        ["Ile kosztuje przeprowadzka?", "Cena zależy od ilości rzeczy, pięter, windy, odległości i tego, czy pakujemy za Ciebie. W formularzu wpisujesz listę rzeczy z ilościami, a dokładną cenę wysyłamy do 24 godzin."],
+        ["Czy rozkręcacie i skręcacie meble?", "Tak. W formularzu zaznacz przy szafie czy łóżku „do rozkręcenia”, a ekipa zabierze odpowiednie narzędzia."],
+        ["Czy przewozicie pianina i sejfy?", "Tak, ciężkie rzeczy przenosimy w większej ekipie, z pasami i wózkami. Wpisz je na liście z wagą, jeśli ją znasz."],
+        ["Czy robicie przeprowadzki za granicę?", "Tak, głównie do Niemiec, Skandynawii, Holandii i Wielkiej Brytanii. Trasę planujemy indywidualnie."]
+      ]
+    },
+    {
+      "key": "oproznianie", "page": "oproznianie.html", "city": "oproznianie-i-wywoz", "form": "oproznianie", "icon": "fa-box-open",
+      "name": "Opróżnianie", "h1city": "Opróżnianie mieszkań i wywóz", "title": "Opróżnianie mieszkań, domów, piwnic i garaży",
+      "cityTitle": "Opróżnianie mieszkań {city} — piwnice, garaże, strychy i wywóz rzeczy",
+      "short": "Mieszkania, domy, garaże, strychy i piwnice.",
+      "review": "Opróżnianie",
+      "scope": ["Opróżnianie pod sprzedaż", "Mieszkania po najemcach", "Mieszkania po zmarłych", "Garaże i komórki", "Strychy i piwnice", "Sprzątanie po opróżnieniu"],
+      "lead": "Opróżnimy mieszkanie, dom, garaż, strych albo piwnicę w jeden dzień. Wyniesiemy wszystko, oddamy do legalnej utylizacji i zostawimy puste, czyste wnętrze, gotowe do sprzedaży lub remontu.",
+      "includes": ["Wyniesienie mebli, AGD, RTV i drobnych rzeczy", "Segregacja i legalna utylizacja odpadów", "Odłożenie rzeczy, które chcesz zachować", "Opróżnianie pod sprzedaż i wynajem, także z kluczami bez Twojej obecności", "Mieszkania po zmarłych, z szacunkiem i dyskrecją", "Sprzątanie po opróżnieniu (na życzenie)"],
+      "faq": [
+        ["Ile trwa opróżnienie mieszkania?", "Typowe mieszkanie 2–3 pokojowe opróżniamy w jeden dzień. Mocno zagracone lokale i domy mogą zająć 2 dni."],
+        ["Czy muszę być na miejscu?", "Nie. Wystarczy przekazać klucze i wskazać rzeczy do zachowania. Wyślemy zdjęcia przed i po."],
+        ["Co się dzieje z rzeczami?", "Odpady oddajemy do legalnej utylizacji. Rzeczy w dobrym stanie możemy przekazać dalej, zamiast je wyrzucać."],
+        ["Czy wystawiacie fakturę?", "Tak, wystawiamy paragon albo fakturę VAT, także dla biur nieruchomości, zarządców i firm."]
+      ]
+    },
+    {
+      "key": "transport", "page": "transport.html", "city": "transport-rzeczy", "form": "transport", "icon": "fa-dolly",
+      "name": "Transport z wniesieniem", "h1city": "Transport rzeczy z wniesieniem", "title": "Transport mebli i ładunków z wniesieniem",
+      "cityTitle": "Transport mebli z wniesieniem {city} — AGD, zakupy z OLX i sklepów",
+      "short": "Meble, AGD, ładunki i zakupy ze sklepów.",
+      "review": "Transport",
+      "scope": ["Wniesienie na piętro", "Odbiór ze sklepu i z OLX", "Meble i AGD", "Palety i materiały", "Ciężkie i nietypowe ładunki"],
+      "lead": "Przywieziemy kanapę z OLX, lodówkę ze sklepu albo paletę materiałów. Wniesiemy na piętro, a stary mebel czy sprzęt możemy od razu zabrać do utylizacji.",
+      "includes": ["Odbiór ze sklepu, magazynu, od osoby prywatnej z OLX", "Wniesienie i ustawienie na miejscu", "Montaż i skręcenie mebli (na życzenie)", "Wywóz starego mebla lub AGD przy okazji", "Zabezpieczenie kocami i pasami", "Transport palet i materiałów budowlanych"],
+      "faq": [
+        ["Czy odbieracie rzeczy kupione na OLX?", "Tak. Podaj adres sprzedającego i godzinę odbioru, resztę załatwimy."],
+        ["Czy wnosicie na piętro bez windy?", "Tak. Wpisz w formularzu piętro i czy jest winda, a cena to uwzględni."],
+        ["Czy da się taniej?", "Tak, jeśli jedziemy w Twoją stronę. Sprawdź zakładkę „Po drodze” z wolnym miejscem w naszych busach."]
+      ]
+    },
+    {
+      "key": "odpady", "page": "odbior-odpadow.html", "city": "odbior-odpadow", "form": "odpady", "icon": "fa-dumpster",
+      "name": "Odbiór odpadów", "h1city": "Wywóz gabarytów i odbiór AGD", "title": "Odbiór gabarytów, AGD, RTV i odpadów zielonych",
+      "cityTitle": "Wywóz gabarytów {city} — odbiór mebli, lodówek, pralek i RTV",
+      "short": "Gabaryty, AGD, RTV, odpady zielone i inne.",
+      "review": "Odbiór odpadów",
+      "scope": ["Gabaryty", "AGD", "RTV i elektronika", "Odpady zielone", "Gruz w workach", "Inne odpady"],
+      "lead": "Odbierzemy stare meble, AGD, RTV, odpady zielone i inne. Sami wyniesiemy je z mieszkania, piwnicy albo posesji i oddamy do legalnej utylizacji.",
+      "includes": ["Wyniesienie z mieszkania, piwnicy, garażu, z posesji", "Gabaryty: meble, materace, dywany, wersalki", "AGD i RTV: lodówki, pralki, telewizory", "Odpady zielone: gałęzie, trawa, liście", "Gruz i odpady remontowe w workach", "Potwierdzenie utylizacji dla firm"],
+      "faq": [
+        ["Czy muszę sam znieść rzeczy?", "Nie. Wyniesiemy je z każdego piętra, także bez windy."],
+        ["Gdzie trafiają odpady?", "Do legalnych punktów utylizacji i recyklingu. Nie zostawiamy niczego w lesie ani przy śmietniku."],
+        ["Czy odbierzecie jedną rzecz?", "Tak, także pojedynczy mebel czy lodówkę. Najtaniej wychodzi, gdy dorzucisz wszystko za jednym razem."]
+      ]
+    },
+    {
+      "key": "rozbiorki", "page": "rozbiorki.html", "city": "rozbiorki", "form": "rozbiorki", "icon": "fa-hammer",
+      "name": "Rozbiórki i skuwanie", "h1city": "Rozbiórki i skuwanie", "title": "Rozbiórki, skuwanie płytek i przygotowanie do remontu",
+      "cityTitle": "Skuwanie płytek i rozbiórki {city} — przygotowanie do remontu, wywóz gruzu",
+      "short": "Kompleksowo przygotujemy mieszkanie do remontu.",
+      "review": "",
+      "scope": ["Kucie płytek", "Rozbiórka pieców", "Zrywanie tapet", "Kasetony i boazeria", "Wyburzanie ścian", "Demontaż zlewów i toalet", "Zrywanie podłóg", "Zrywanie sufitów", "Skuwanie tynków", "Wywóz gruzu"],
+      "lead": "Przygotujemy mieszkanie do remontu od A do Z: skujemy płytki i tynki, rozbierzemy piec, zerwiemy tapety, kasetony, boazerię, podłogi i sufity, zdemontujemy sanitariaty i wywieziemy cały gruz.",
+      "includes": ["Kucie płytek ze ścian i podłóg", "Rozbiórka pieców kaflowych", "Zrywanie tapet, kasetonów i boazerii", "Wyburzanie ścian działowych", "Demontaż zlewów, toalet, wanien i zabudowy kuchennej", "Zrywanie podłóg i sufitów", "Skuwanie tynków i wylewek", "Wywóz gruzu i sprzątanie po pracach"],
+      "faq": [
+        ["Czy wywozicie gruz?", "Tak, gruz pakujemy w worki lub big bagi i wywozimy do utylizacji. Możesz też mieć własny kontener."],
+        ["Jak szybko przygotujecie łazienkę do remontu?", "Standardową łazienkę skuwamy i opróżniamy zwykle w jeden dzień."],
+        ["Czy wyburzacie ściany nośne?", "Wyburzamy ściany działowe. Ścianę nośną tylko z projektem i zgodą konstruktora."]
+      ]
+    },
+    {
+      "key": "przewoz", "page": "przewozy-osob.html", "city": "przewozy-osob", "form": "przewoz", "icon": "fa-van-shuttle",
+      "name": "Przewóz osób", "h1city": "Przewóz osób", "title": "Przewóz osób busem: lotniska, wesela, wyjazdy firmowe",
+      "cityTitle": "Przewóz osób {city} — bus na lotnisko, wesela i wyjazdy firmowe",
+      "short": "Busy do 8 osób z bagażem.",
+      "review": "Przewóz osób",
+      "scope": ["Lotniska: Gdańsk, Szczecin, Berlin", "Wesela i imprezy", "Wyjazdy firmowe", "Przewóz z bagażem"],
+      "lead": "Zawieziemy Cię na lotnisko, wesele albo wyjazd firmowy. Busy do 8 osób z miejscem na bagaż, punktualnie i bez przesiadek.",
+      "includes": ["Transfery na lotniska: Gdańsk, Szczecin, Berlin", "Wesela, imprezy i wyjazdy grupowe", "Wyjazdy firmowe i delegacje", "Miejsce na duży bagaż", "Kurs powrotny tego samego lub innego dnia", "Faktura VAT dla firm"],
+      "faq": [
+        ["Ile osób zabierzecie?", "Do 8 osób w jednym busie. Większe grupy obsługujemy kilkoma pojazdami."],
+        ["Czy czekacie przy opóźnionym locie?", "Tak. Podaj numer lotu, a sprawdzimy godzinę przylotu."]
+      ]
+    }
+  ]
+}
